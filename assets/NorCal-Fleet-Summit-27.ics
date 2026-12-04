@@ -1,0 +1,16 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//NorCal Clean Cities//NorCal Fleet Summit 27//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:nfs27-20270325@norcalcleancities.org
+DTSTAMP:20261203T220000Z
+DTSTART;VALUE=DATE:20270325
+DTEND;VALUE=DATE:20270326
+SUMMARY:NorCal Fleet Summit 27
+LOCATION:Citrus Heights Event Center\, 6300 Fountain Square Drive\, Citrus Heights\, CA 95621
+DESCRIPTION:Welcome Reception the evening of March 24. Details and registration: https://norcalcleancities.org/fleet-summit/
+URL:https://norcalcleancities.org/fleet-summit/
+END:VEVENT
+END:VCALENDAR
