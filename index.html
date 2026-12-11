@@ -216,13 +216,18 @@ html{background:#0d2237}body{background:#fff}
 .nfs-sched h3{font-size:1.15rem;font-weight:800}
 .nfs-sched p{font-size:.95rem;margin-top:3px;color:var(--navy-80)}
 .nfs-agenda-extra{margin-top:var(--s5);display:flex;flex-wrap:wrap;gap:var(--s2) var(--s5);font-size:.97rem;padding-left:var(--s5)}
-.nfs-eve-note{font-size:.95rem;color:var(--navy-80);padding:var(--s3) 0 var(--s3) var(--s5);margin:0}
-.nfs-eve-note b{display:inline-block;margin-right:.5em;color:var(--green);font-weight:800;letter-spacing:.04em}
-.nfs-sched+.nfs-eve-note{margin-top:var(--s2)}
+.nfs-eve-card{display:flex;gap:var(--s4);align-items:flex-start;margin:0 0 var(--s5);padding:var(--s4) var(--s5);border:1.5px solid var(--gold);border-radius:14px;background:var(--gold-15)}
+.nfs-eve-card svg{flex:none;width:26px;height:26px;color:var(--navy);margin-top:2px}
+.nfs-eve-k{display:block;font-size:.72rem;font-weight:800;letter-spacing:.16em;text-transform:uppercase;color:var(--green)}
+.nfs-eve-card p{margin:var(--s1) 0 0;font-size:1rem;line-height:1.5;color:var(--navy)}
+.nfs-eve-card b{font-weight:800}
+.nfs-day-label{margin:0 0 var(--s2);padding-left:var(--s5);font-size:.72rem;font-weight:800;letter-spacing:.16em;text-transform:uppercase;color:var(--navy-60)}
+.nfs-day-label b{color:var(--navy);margin-right:.6em}
+.nfs-sched li.is-evening .nfs-time{color:var(--green)}
 .nfs-agenda-extra a{color:var(--navy);font-weight:700;text-underline-offset:3px}
 .nfs-agenda-after{padding-bottom:clamp(56px,8vw,104px)}
 @media (min-width:900px) and (min-height:680px){
-  .nfs27.nfs-motion .nfs-agenda-pin{height:360vh}
+  .nfs27.nfs-motion .nfs-agenda-pin{height:400vh}
   .nfs27.nfs-motion .nfs-agenda-list{translate:0 var(--shift,0px)}
   .nfs27.nfs-motion .nfs-agenda-stage{overflow:hidden}
   .nfs27.nfs-motion .nfs-agenda-stage{position:sticky;top:75px;height:calc(100vh - 75px);display:flex;align-items:flex-start;padding-top:clamp(32px,7vh,72px)}
@@ -264,7 +269,7 @@ html{background:#0d2237}body{background:#fff}
 .nfs-evfoot p{color:#dde7ee;font-size:.97rem;margin-top:var(--s1)}
 @media (max-width:899px){.nfs-agenda-grid{grid-template-columns:minmax(0,1fr);gap:var(--s6)}}
 @media (max-width:860px){.nfs-evenings{grid-template-columns:minmax(0,1fr)}}
-@media (max-width:480px){.nfs-sched li{grid-template-columns:minmax(0,1fr);gap:var(--s1);padding-left:0}.nfs-agenda-extra,.nfs-eve-note{padding-left:0}}
+@media (max-width:480px){.nfs-sched li{grid-template-columns:minmax(0,1fr);gap:var(--s1);padding-left:0}.nfs-agenda-extra,.nfs-day-label{padding-left:0}.nfs-eve-card{padding:var(--s4)}}
 
 /* ---------- Sponsor ---------- */
 .nfs-sponsor{position:relative;color:var(--white);background:var(--navy-deep);overflow:hidden;isolation:isolate}
@@ -569,17 +574,21 @@ html{background:#0d2237}body{background:#fff}
               <svg viewBox="0 0 120 120"><circle class="nfs-dial-track" cx="60" cy="60" r="54"/><circle class="nfs-dial-fill" cx="60" cy="60" r="54" pathLength="100"/><g class="nfs-dial-ticks"></g></svg>
               <div class="nfs-clock-row"><span class="nfs-clock-t" data-clock-time>8:30</span><span class="nfs-clock-m" data-clock-mer>AM</span></div>
             </div>
-            <div class="nfs-clock-cap"><span class="nfs-clock-k" data-clock-k>Session 1 of 10</span><span class="nfs-clock-s" data-clock-title>Check-in and displays</span></div>
+            <div class="nfs-clock-cap"><span class="nfs-clock-k" data-clock-k>Session 1 of 11</span><span class="nfs-clock-s" data-clock-title>Check-in and displays</span></div>
           </div>
           <p class="nfs-countdown" data-countdown hidden></p>
           <p class="nfs-note">More details coming soon. Times, sessions, and speakers will be posted as they are confirmed. Schedule is subject to change.</p>
         </div>
         <div class="nfs-agenda-list">
           <!-- EDIT: SCHEDULE  one <li> per session -->
-          <p class="nfs-eve-note"><b>Wednesday, March 24</b> Join us the night before for the Welcome Reception at Drakes: The Barn, hosted by Geotab and Advantage One.</p>
+          <aside class="nfs-eve-card" aria-label="Welcome Reception, the night before">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5z"/></svg>
+            <div><span class="nfs-eve-k">The night before</span><p>Join us the night before, <b>Wednesday, March 24</b>, for the Welcome Reception at Drakes: The Barn in West Sacramento, hosted by Geotab and Advantage One.</p></div>
+          </aside>
+          <p class="nfs-day-label"><b>Thursday, March 25</b> Summit day</p>
           <ol class="nfs-sched">
             <li><span class="nfs-time">8:30<small>AM</small></span><div><h3>Check-in and displays</h3><p>Vehicle displays open on the lot with hot coffee and breakfast pastries</p></div></li>
-            <li><span class="nfs-time">9:00<small>AM</small></span><div><h3>Welcome &amp; opening keynote</h3><p>Setting the stage for the day</p></div></li>
+            <li><span class="nfs-time">9:00<small>AM</small></span><div><h3>Welcome</h3><p>Setting the stage for the day</p></div></li>
             <li><span class="nfs-time">9:30<small>AM</small></span><div><h3>Keynote speaker</h3><p>Kick the day off with our keynote speaker</p></div></li>
             <li><span class="nfs-time">10:00<small>AM</small></span><div><h3>Opening panel</h3><p>Interactive panel on the newest fleet technologies</p></div></li>
             <li><span class="nfs-time">10:45<small>AM</small></span><div><h3>Coffee break</h3><p>Grab a coffee and a snack and network with other attendees</p></div></li>
@@ -588,8 +597,8 @@ html{background:#0d2237}body{background:#fff}
             <li><span class="nfs-time">1:00<small>PM</small></span><div><h3>Afternoon breakout sessions</h3><p>Panels and presentations on funding opportunities, planning and operations, leadership and culture, and workforce development</p></div></li>
             <li><span class="nfs-time">2:45<small>PM</small></span><div><h3>Break</h3><p>An opportunity for networking and a snack</p></div></li>
             <li><span class="nfs-time">3:00<small>PM</small></span><div><h3>Closing remarks</h3><p>Wrap the day up with us</p></div></li>
+            <li class="is-evening"><span class="nfs-time">5:00<small>PM</small></span><div><h3>Networking Reception</h3><p>At Out of Bounds Brewing in Folsom. Meet for a drink, a bite, and an opportunity to keep the conversation going</p></div></li>
           </ol>
-          <p class="nfs-eve-note"><b>5:00 PM</b> Networking Reception at Out of Bounds Brewing in Folsom. Meet for a drink, a bite, and an opportunity to keep the conversation going.</p>
           <div class="nfs-agenda-extra" data-pending>
           <span>Speakers announced soon.</span>
           <a href="mailto:claurentine@norcalcleancities.org?subject=NorCal%20Fleet%20Summit%3A%20topic%20idea">Suggest a topic</a>
