@@ -1,0 +1,898 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="theme-color" content="#12314e">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Contact Sheet · NorCal Fleet Summit 27 · March 25, 2027 · Citrus Heights, CA</title>
+<meta name="description" content="The First Annual NorCal Fleet Summit: a full day of sessions, panels, vehicle displays and networking for Northern California's public and private fleets. March 25, 2027, Citrus Heights Event Center.">
+<meta name="robots" content="noindex">
+<link rel="preload" href="anton.ttf" as="font" type="font/ttf" crossorigin>
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Albert+Sans:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+</head>
+<body>
+<!-- Design study only. Registration and sponsorship are simulations. -->
+<div class="nfs27" id="top">
+<script>(function(r){if('IntersectionObserver' in window&&matchMedia('(prefers-reduced-motion: no-preference)').matches){r.classList.add('nfs-motion');setTimeout(function(){if(!r.classList.contains('nfs-ready'))r.classList.remove('nfs-motion')},2500)}})(document.currentScript.parentNode)</script>
+<style>
+
+/* NorCal Fleet Summit 27 · brand tokens from Eric's brand guide (Dec 1 2026) and kit (Dec 3 2026).
+   One green (#2F8A57) for labels and rules only. Gold is for buttons and highlights on navy, never text on white. */
+.nfs27{
+  --navy:#12314e; --navy-deep:#0d2237; --navy-80:#415a71; --navy-60:#718395; --navy-15:#dbe0e4;
+  --steel:#719db9; --steel-40:#c6d8e3; --steel-15:#eaf0f4; --lightblue:#aac4d4; --lb-15:#f2f6f9;
+  --gold:#ffc107; --gold-80:#ffcd39; --gold-15:#fff6da; --green:#2f8a57; --white:#fff;
+  --font:"Albert Sans",system-ui,-apple-system,"Segoe UI",sans-serif;
+  --s1:4px; --s2:8px; --s3:12px; --s4:16px; --s5:24px; --s6:32px; --s7:48px; --s8:64px; --s9:96px;
+  --wrap:1180px; --radius:14px; --radius-lg:20px;
+  --ease-out:cubic-bezier(.2,.7,.2,1); --ease-in-out:cubic-bezier(.65,0,.35,1);
+  --shadow:0 1px 2px rgb(13 34 55/.06),0 14px 34px -18px rgb(13 34 55/.4);
+  font-family:var(--font); color:var(--navy-80); background:var(--white);
+  font-size:17px; line-height:1.6; -webkit-font-smoothing:antialiased;
+}
+.nfs27 *,.nfs27 *::before,.nfs27 *::after{box-sizing:border-box}
+html,body{margin:0;overflow-x:clip}
+html{scroll-behavior:smooth;scroll-padding-top:84px}
+html{background:#0d2237}body{background:#fff}
+.nfs27 :where(img){max-width:100%;display:block}
+.nfs27 :where(h1,h2,h3,h4){font-family:var(--font);color:var(--navy);margin:0;font-style:normal;letter-spacing:-.02em;line-height:1.1;overflow-wrap:anywhere;min-width:0}
+.nfs27 :where(p){margin:0}
+.nfs27 :where(a){color:inherit}
+.nfs27 :focus-visible{outline:3px solid var(--gold);outline-offset:3px;border-radius:4px}
+.nfs-wrap{width:min(var(--wrap),100% - 2*clamp(20px,4vw,40px));margin-inline:auto}
+.nfs-section{padding-block:clamp(44px,5.5vw,76px)}
+.nfs-eyebrow{display:block;font-size:.78rem;font-weight:800;letter-spacing:.18em;text-transform:uppercase;color:var(--green);margin-bottom:var(--s3)}
+.nfs-on-navy .nfs-eyebrow{color:var(--gold)}
+.nfs-h2{font-size:clamp(2rem,4vw,3rem);font-weight:800}
+.nfs-lede{font-size:1.12rem;line-height:1.7;color:var(--navy-80);max-width:60ch}
+
+/* Buttons: gold with navy text, hover gold 80% */
+.nfs-btn{display:inline-flex;align-items:center;justify-content:center;gap:.5em;min-height:48px;padding:0 1.5em;border-radius:10px;font:800 .98rem/1 var(--font);letter-spacing:.01em;text-decoration:none;white-space:nowrap;cursor:pointer;border:2px solid transparent;transition:background-color .18s var(--ease-out),transform .18s var(--ease-out),border-color .18s}
+.nfs-btn-gold{background:var(--gold);color:var(--navy)}
+.nfs-btn-gold:hover{background:var(--gold-80)}
+.nfs-btn-gold:active{transform:translateY(1px)}
+.nfs-btn-line{background:transparent;color:var(--white);border-color:rgb(255 255 255/.6)}
+.nfs-btn-line:hover{border-color:var(--white);background:rgb(255 255 255/.08)}
+.nfs-btn-navy{background:var(--navy);color:var(--white)}
+.nfs-btn-navy:hover{background:var(--navy-deep)}
+.nfs-btns{display:flex;flex-wrap:wrap;gap:var(--s3)}
+.nfs-center{text-align:center}.nfs-center .nfs-btns{justify-content:center}
+.nfs-cta-row{margin-top:var(--s7);display:flex;justify-content:center}
+
+/* ---------- Header: sticky, navy, 3px green line ---------- */
+.nfs-head{position:sticky;top:0;z-index:50;background:var(--navy);border-bottom:3px solid var(--green);transition:box-shadow .2s}
+.nfs-head.is-scrolled{box-shadow:0 10px 30px -12px rgb(13 34 55/.6)}
+.nfs-head-in{display:flex;align-items:center;justify-content:space-between;gap:var(--s5);min-height:72px;width:min(1280px,100% - 2*clamp(16px,3vw,40px));margin-inline:auto}
+.nfs-logo{display:block;flex:none}
+.nfs-logo img{height:40px;width:auto}
+.nfs-nav{display:flex;align-items:center;gap:clamp(16px,2.2vw,30px)}
+.nfs-nav a{color:var(--white);text-decoration:none;font-weight:600;font-size:.97rem;opacity:.88;transition:opacity .15s}
+.nfs-nav a:hover{opacity:1;text-decoration:underline;text-underline-offset:6px;text-decoration-thickness:2px;text-decoration-color:var(--gold)}
+.nfs-head .nfs-btn{min-height:42px;padding:0 1.2em}
+.nfs-menu-btn{display:none;width:44px;height:44px;border:0;background:transparent;color:var(--white);cursor:pointer;border-radius:8px}
+.nfs-menu-btn svg{width:26px;height:26px}
+.nfs-mobile{display:none}
+@media (max-width:900px){
+  .nfs-nav{display:none}
+  .nfs-menu-btn{display:inline-grid;place-items:center}
+  .nfs-head-right{display:flex;align-items:center;gap:var(--s2)}
+  .nfs-logo img{height:34px}
+  .nfs-mobile{display:block;position:fixed;inset:75px 0 0 0;background:var(--navy);padding:var(--s5) clamp(20px,5vw,40px);transform:translateY(-8px);opacity:0;visibility:hidden;transition:opacity .2s var(--ease-out),transform .2s var(--ease-out),visibility 0s .2s;z-index:49}
+  .nfs-mobile.is-open{opacity:1;visibility:visible;transform:none;transition-delay:0s}
+  .nfs-mobile a{display:block;color:var(--white);text-decoration:none;font-size:1.5rem;font-weight:700;padding:var(--s4) 0;border-bottom:1px solid rgb(255 255 255/.12)}
+  .nfs-mobile a.nfs-btn{display:flex;margin-top:var(--s6);width:100%;padding:0 1.5em;color:var(--navy);font-size:1.05rem;border-bottom:0}
+}
+@media (max-width:420px){.nfs-head-right .nfs-btn-gold{display:none}}
+
+/* ---------- Hero ---------- */
+.nfs-hero{position:relative;color:var(--white);background:var(--navy-deep);isolation:isolate}
+.nfs-hero-img{position:absolute;inset:0;z-index:-2}
+.nfs-hero-img img{width:100%;height:100%;object-fit:cover;object-position:50% 45%}
+.nfs-hero::before{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(90deg,rgb(13 34 55/.92) 0%,rgb(13 34 55/.78) 45%,rgb(13 34 55/.45) 100%),linear-gradient(0deg,rgb(13 34 55/.9) 0%,rgb(13 34 55/0) 40%)}
+.nfs-hero-in{padding-block:clamp(64px,10vw,128px) clamp(40px,6vw,64px)}
+.nfs-pill{display:inline-flex;flex-wrap:wrap;gap:.25em .7em;align-items:center;background:var(--gold);color:var(--navy);font-weight:800;font-size:.8rem;letter-spacing:.12em;text-transform:uppercase;padding:.55em 1.1em;border-radius:999px}
+.nfs-pill i{font-style:normal;opacity:.55}
+@media (max-width:560px){.nfs-pill{font-size:.72rem;letter-spacing:.08em;border-radius:14px;padding:.6em 1em}}
+.nfs-hero h1{color:var(--white);font-size:clamp(2.7rem,7.2vw,5.6rem);font-weight:900;line-height:.98;letter-spacing:-.035em;margin-top:var(--s5);max-width:12ch}
+.nfs-hero h1 span{color:var(--gold)}
+.nfs-hero-sub{font-size:clamp(1.15rem,2vw,1.45rem);font-weight:700;color:var(--white);margin-top:var(--s5);max-width:34ch;line-height:1.35}
+.nfs-hero-copy{color:#dde7ee;font-size:1.08rem;line-height:1.7;margin-top:var(--s4);max-width:56ch}
+.nfs-hero .nfs-btns{margin-top:var(--s6)}
+.nfs-free{margin-top:var(--s3);font-weight:700;color:var(--gold);font-size:.98rem}
+.nfs-cal{position:relative;z-index:20;display:inline-block;margin-top:var(--s4)}
+.nfs-cal summary{list-style:none;display:inline-flex;align-items:center;gap:.55em;cursor:pointer;font-weight:700;font-size:.95rem;color:var(--white);padding:.5em .2em;border-bottom:1px solid rgb(255 255 255/.35);transition:color .2s,border-color .2s}
+.nfs-cal summary::-webkit-details-marker{display:none}
+.nfs-cal summary svg{width:18px;height:18px;color:var(--gold)}
+.nfs-cal summary:hover,.nfs-cal[open] summary{color:var(--gold);border-color:var(--gold)}
+.nfs-cal summary:focus-visible{outline:2px solid var(--gold);outline-offset:4px;border-radius:4px}
+.nfs-cal-menu{position:absolute;left:0;top:calc(100% + 10px);z-index:5;min-width:260px;background:var(--white);border-radius:12px;padding:6px;box-shadow:0 18px 40px rgb(13 34 55/.35);animation:nfs-pop .18s var(--ease-out)}
+.nfs-cal-menu a{display:block;padding:.75em .9em;border-radius:8px;color:var(--navy);font-weight:700;font-size:.95rem;text-decoration:none}
+.nfs-cal-menu a:hover,.nfs-cal-menu a:focus-visible{background:var(--steel-15);outline:0}
+.nfs-cal-menu small{display:block;font-weight:500;font-size:.8rem;color:var(--navy-60);margin-top:2px}
+@keyframes nfs-pop{from{opacity:0;transform:translateY(-4px)}}
+.nfs-facts{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:var(--s5);margin-top:clamp(48px,7vw,80px);padding-top:var(--s6);border-top:1px solid rgb(255 255 255/.18)}
+.nfs-facts.has-cost{grid-template-columns:repeat(5,minmax(0,1fr))}
+.nfs-fact{border-left:3px solid var(--green);padding-left:var(--s4)}
+.nfs-fact b{display:block;font-size:.72rem;letter-spacing:.18em;text-transform:uppercase;color:var(--lightblue);font-weight:800;margin-bottom:var(--s1)}
+.nfs-fact strong{display:block;color:var(--white);font-size:1.08rem;line-height:1.3;font-weight:700}
+.nfs-fact span{display:block;color:#c6d8e3;font-size:.9rem;line-height:1.45;margin-top:2px}
+@media (max-width:900px){.nfs-facts,.nfs-facts.has-cost{grid-template-columns:repeat(2,minmax(0,1fr));row-gap:var(--s6)}}
+@media (max-width:440px){.nfs-facts,.nfs-facts.has-cost{grid-template-columns:minmax(0,1fr)}}
+
+/* ---------- Sponsored by ---------- */
+.nfs-sponsors{padding-block:var(--s6);border-bottom:1px solid var(--navy-15)}
+.nfs-sponsors-in{display:flex;align-items:center;justify-content:center;flex-wrap:wrap;gap:var(--s5) clamp(32px,6vw,72px)}
+.nfs-sponsors-label{font-size:.75rem;font-weight:800;letter-spacing:.2em;text-transform:uppercase;color:var(--navy)}
+.nfs-sponsors a,.nfs-sponsors .nfs-slogo{display:block;transition:opacity .15s,transform .2s var(--ease-out)}
+.nfs-sponsors a:hover{transform:translateY(-2px)}
+.nfs-sponsors img{height:40px;width:auto;object-fit:contain}
+.nfs-sponsors .nfs-tall img{height:46px}
+.nfs-sponsors .nfs-geotab img{height:72px;margin-block:-14px}
+
+/* ---------- About ---------- */
+.nfs-about{background:var(--lb-15)}
+.nfs-about-grid{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,.95fr);gap:clamp(32px,5vw,72px);align-items:center}
+.nfs-about h2{font-size:clamp(2rem,3.8vw,2.9rem);font-weight:800;max-width:18ch}
+.nfs-about-text p{margin-top:var(--s4);font-size:1.07rem;line-height:1.75}
+.nfs-about-text p:first-of-type{margin-top:var(--s5)}
+.nfs-about-photo{position:relative}
+.nfs-about-photo img{width:100%;aspect-ratio:4/3.4;object-fit:cover;object-position:50% 72%;border-radius:var(--radius-lg)}
+.nfs-about-photo figcaption{font-size:.85rem;color:var(--navy-60);margin-top:var(--s3)}
+.nfs-topics{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:var(--s5);margin-top:clamp(40px,6vw,64px)}
+.nfs-topic{padding-top:var(--s5);border-top:3px solid var(--navy)}
+.nfs-topic:nth-child(2){border-color:var(--green)}.nfs-topic:nth-child(3){border-color:var(--gold)}
+.nfs-topic h3{font-size:1.15rem;font-weight:800}
+.nfs-topic ul{list-style:none;margin:var(--s4) 0 0;padding:0}
+.nfs-topic li{padding:9px 0;position:relative;border-top:1px solid var(--navy-15);font-size:1rem;color:var(--navy-80)}
+.nfs-topic li:first-child{border-top:0}
+
+@media (max-width:860px){.nfs-about-grid{grid-template-columns:minmax(0,1fr)}.nfs-topics{grid-template-columns:minmax(0,1fr)}}
+
+/* ---------- What to expect ---------- */
+.nfs-expect{background:var(--steel-15)}
+.nfs-head2{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);gap:var(--s6);align-items:end}
+.nfs-head2 p{font-size:1.07rem;line-height:1.7}
+.nfs-story{margin-top:var(--s7)}
+.nfs-story-media{display:none}
+.nfs-story-steps{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:var(--s6) var(--s5)}
+.nfs-step{display:grid;grid-template-columns:auto minmax(0,1fr);gap:var(--s2) var(--s4);align-content:start}
+.nfs-step-img{grid-column:1/-1;width:100%;aspect-ratio:4/3;object-fit:cover;border-radius:var(--radius-lg);margin-bottom:var(--s3)}
+.nfs-step-n{font-size:.85rem;font-weight:800;letter-spacing:.1em;color:var(--green);padding-top:.45em;font-variant-numeric:tabular-nums}
+.nfs-step h3{font-size:1.45rem;font-weight:800}
+.nfs-step p{margin-top:var(--s2);font-size:1.02rem;line-height:1.65;max-width:44ch}
+@media (max-width:640px){.nfs-story-steps{grid-template-columns:minmax(0,1fr)}.nfs-step-img{aspect-ratio:16/9}.nfs-head2{grid-template-columns:minmax(0,1fr)}}
+@media (min-width:900px) and (min-height:680px){
+  .nfs27.nfs-motion .nfs-story{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(40px,5vw,80px);margin-top:var(--s6)}
+  .nfs27.nfs-motion .nfs-story-media{display:block;position:sticky;top:calc(75px + (100vh - 75px - min(58vh,540px)) / 2);height:min(58vh,540px);border-radius:var(--radius-lg);overflow:hidden;background:var(--navy-deep);align-self:start}
+  .nfs-story-media figure{position:absolute;inset:0;margin:0;clip-path:inset(100% 0 0 0);transition:clip-path .9s var(--ease-out)}
+  .nfs-story-media figure.is-on{clip-path:inset(0 0 0 0);z-index:2}
+  .nfs-story-media figure.was-on{clip-path:inset(0 0 0 0);z-index:1;transition:none}
+  .nfs-story-media img{width:100%;height:100%;object-fit:cover;transform:scale(1.12);transition:transform 1.6s var(--ease-out)}
+  .nfs-story-media figure.is-on img{transform:scale(1)}
+  .nfs-story-count{position:absolute;left:var(--s5);bottom:var(--s5);z-index:3;color:var(--white);font-size:.85rem;font-weight:700;letter-spacing:.12em;background:rgb(13 34 55/.55);backdrop-filter:blur(6px);padding:.45em .9em;border-radius:999px}
+  .nfs-story-count b{color:var(--gold);font-weight:800}
+  .nfs27.nfs-motion .nfs-story-steps{display:block;padding-block:12vh 6vh}
+  .nfs27.nfs-motion .nfs-step{min-height:34vh;align-content:center;opacity:.25;transition:opacity .5s var(--ease-out)}
+  .nfs27.nfs-motion .nfs-step.is-on{opacity:1}
+  .nfs27.nfs-motion .nfs-step-img{display:none}
+  .nfs27.nfs-motion .nfs-step-n{font-size:clamp(3.5rem,6vw,5.5rem);letter-spacing:-.04em;line-height:.9;padding-top:0;color:var(--navy-15);grid-column:1/-1;margin-bottom:var(--s3);transition:color .5s}
+  .nfs27.nfs-motion .nfs-step.is-on .nfs-step-n{color:var(--gold)}
+  .nfs27.nfs-motion .nfs-step div{grid-column:1/-1}
+  .nfs27.nfs-motion .nfs-step h3{font-size:clamp(1.8rem,2.6vw,2.4rem)}
+  .nfs27.nfs-motion .nfs-step p{font-size:1.1rem}
+}
+
+/* ---------- Agenda ---------- */
+
+.nfs-agenda-grid{display:grid;grid-template-columns:minmax(0,3fr) minmax(0,7fr);gap:clamp(32px,5vw,76px);align-items:start;padding-top:clamp(56px,8vw,104px)}
+.nfs-agenda-lead{border-top:6px solid var(--navy);padding-top:20px}
+@media(min-width:900px) and (min-height:680px){
+  .nfs-agenda-lead{position:sticky;top:104px}
+}
+#nfs-agenda-h{font-size:clamp(2.6rem,4.5vw,4rem);font-weight:900;line-height:.98;letter-spacing:-.05em;margin:16px 0 24px;text-wrap:balance}
+.nfs-agenda-date{font-size:1.14rem;font-weight:800;color:var(--navy);line-height:1.45}
+.nfs-agenda-date span{display:block;font-weight:500;font-size:1rem;color:var(--navy-80);margin-top:6px}
+.nfs-road-bar{display:flex;align-items:center;gap:12px;flex-wrap:wrap;background:var(--navy);color:var(--white);padding:12px 16px;border-radius:10px 10px 0 0}
+.nfs-road-bar output{margin-left:auto;font-size:.8rem;font-weight:800;letter-spacing:.1em;text-transform:uppercase;color:var(--gold)}
+.nfs-road-filter:not([hidden]){display:flex;flex-wrap:wrap;gap:6px}
+.nfs-road-filter button{appearance:none;cursor:pointer;font:700 1rem var(--font);min-height:44px;padding:8px 14px;background:transparent;color:inherit;border:1px solid var(--steel);border-radius:6px}
+.nfs-road-filter button:hover{border-color:var(--white)}
+.nfs-road-filter button[aria-pressed=true]{background:var(--gold);color:var(--navy-deep);border-color:var(--gold)}
+.nfs-road-filter button:focus-visible{outline:2px solid var(--white);outline-offset:2px}
+.nfs-sched{list-style:none;margin:0;padding:0;background:linear-gradient(var(--navy),var(--navy)) 31px 0/8px 100% no-repeat}
+.nfs-sched li:not([hidden]){display:grid;grid-template-columns:70px 8rem minmax(0,1fr);gap:12px;align-items:start;padding:28px 0;position:relative}
+.nfs-sched li::after{content:"";position:absolute;bottom:0;left:82px;right:0;height:1px;background:var(--navy-15)}
+.nfs-stop{justify-self:center;display:grid;place-items:center;width:40px;height:40px;border:3px solid var(--navy);border-radius:50%;background:var(--gold);color:var(--navy-deep);font-size:.98rem;font-weight:900;box-shadow:0 0 0 4px var(--white)}
+.nfs-time{font-size:1.75rem;letter-spacing:-.045em;line-height:1.18;font-weight:900;color:var(--navy);font-variant-numeric:tabular-nums}
+.nfs-time time{white-space:nowrap}
+.nfs-time small{font-size:.78rem;letter-spacing:.04em}
+.nfs-time span{display:block;font-size:1rem;letter-spacing:0;color:var(--navy-80);font-weight:700;margin-top:4px}
+.nfs-sched h3{font-size:clamp(1.35rem,2vw,1.75rem);font-weight:800;line-height:1.18;text-wrap:balance}
+.nfs-sched p{margin-top:6px;line-height:1.5}
+.nfs-agenda-extra{display:flex;flex-wrap:wrap;gap:8px 24px;margin-top:24px;font-size:1rem}
+@media(max-width:640px){
+  .nfs-road-filter:not([hidden]){display:grid;width:100%;grid-template-columns:repeat(2,minmax(0,1fr))}
+  .nfs-road-filter button{padding:8px 2px;overflow-wrap:anywhere}
+  .nfs-sched{background-position:16px 0}
+  .nfs-sched li:not([hidden]){grid-template-columns:40px minmax(0,1fr);gap:8px 14px;padding:22px 0}
+  .nfs-stop{grid-row:1/3;width:34px;height:34px;font-size:.86rem}
+  .nfs-sched li::after{left:54px}
+  .nfs-time{font-size:1.45rem}
+  .nfs-time span{display:inline}
+}
+.nfs-eve-card{display:flex;gap:var(--s4);align-items:flex-start;margin:0 0 var(--s5);padding:var(--s4) var(--s5);border:1.5px solid var(--gold);border-radius:14px;background:var(--gold-15)}
+.nfs-eve-card svg{flex:none;width:26px;height:26px;color:var(--navy);margin-top:2px}
+.nfs-eve-k{display:block;font-size:.72rem;font-weight:800;letter-spacing:.16em;text-transform:uppercase;color:var(--green)}
+.nfs-eve-card p{margin:var(--s1) 0 0;font-size:1rem;line-height:1.5;color:var(--navy)}
+.nfs-eve-card b{font-weight:800}
+.nfs-eve-card .nfs-eve-k{color:var(--navy)}
+.nfs-agenda-extra a{color:var(--navy);font-weight:700;text-underline-offset:3px}
+.nfs-agenda-after{padding-bottom:clamp(56px,8vw,104px)}
+.nfs-evenings-h{font-size:1.5rem;font-weight:800;margin-top:clamp(48px,6vw,72px);margin-bottom:var(--s5)}
+.nfs-evenings{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:var(--s4)}
+.nfs-evening{position:relative;min-height:320px;border-radius:var(--radius-lg);overflow:hidden;color:var(--white);display:flex;flex-direction:column;justify-content:space-between;padding:var(--s6);isolation:isolate}
+.nfs-evening img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;z-index:-2;transition:transform .7s var(--ease-out)}
+.nfs-evening:hover img{transform:scale(1.04)}
+.nfs-evening::before{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(165deg,rgb(13 34 55/.3) 0%,rgb(13 34 55/.45) 40%,rgb(13 34 55/.93) 100%)}
+.nfs-evday{display:flex;align-items:flex-start;gap:var(--s3);font-size:4rem;font-weight:900;line-height:1;letter-spacing:-.04em}
+.nfs-evday span{font-size:.8rem;letter-spacing:.18em;text-transform:uppercase;line-height:1.35;margin-top:.7em;color:var(--gold);font-weight:800}
+.nfs-evfoot{border-top:1px solid rgb(255 255 255/.28);padding-top:var(--s4)}
+.nfs-evfoot b{font-size:.75rem;letter-spacing:.18em;text-transform:uppercase;color:var(--gold);font-weight:800}
+.nfs-evfoot h3{color:var(--white);font-size:1.8rem;font-weight:800;margin-top:var(--s1)}
+.nfs-evfoot p{color:#dde7ee;font-size:.97rem;margin-top:var(--s1)}
+@media (max-width:899px){.nfs-agenda-grid{grid-template-columns:minmax(0,1fr);gap:var(--s6)}}
+@media (max-width:860px){.nfs-evenings{grid-template-columns:minmax(0,1fr)}}
+@media (max-width:480px){.nfs-eve-card{padding:var(--s4)}}
+
+/* ---------- Sponsor ---------- */
+.nfs-sponsor{position:relative;color:var(--white);background:var(--navy-deep);overflow:hidden;isolation:isolate}
+.nfs-sponsor::before{content:"";position:absolute;inset:auto -10% -40% auto;width:60%;aspect-ratio:1;z-index:-1;background:radial-gradient(closest-side,rgb(255 193 7/.12),rgb(255 193 7/0))}
+.nfs-sponsor-grid{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:clamp(40px,6vw,88px);align-items:center}
+.nfs-sponsor h2{color:var(--white)}
+.nfs-sponsor p{color:#dde7ee;font-size:1.08rem;line-height:1.7;margin-top:var(--s4);max-width:46ch}
+.nfs-sponsor .nfs-btns{margin-top:var(--s6)}
+.nfs-sponsor .nfs-small{font-size:.95rem;color:var(--lightblue);margin-top:var(--s5)}
+.nfs-sponsor .nfs-small a{color:var(--white);font-weight:700}
+.nfs-spots{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));grid-template-rows:repeat(3,minmax(178px,1fr));gap:var(--s3)}
+.nfs-spot{position:relative;border-radius:var(--radius);overflow:hidden;isolation:isolate;display:flex;align-items:flex-end;min-height:150px}
+.nfs-spot-tall{grid-row:span 3}
+.nfs-spot img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;z-index:-2;transition:transform .8s var(--ease-out)}
+.nfs-spot::before{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(180deg,rgb(13 34 55/0) 25%,rgb(13 34 55/.92) 100%)}
+.nfs-spot:hover img{transform:scale(1.05)}
+.nfs-spot div{padding:var(--s4) var(--s4) var(--s4)}
+.nfs-spot b{display:block;font-size:1.15rem;font-weight:800;color:var(--white)}
+.nfs-spot span{display:block;font-size:.88rem;line-height:1.4;color:#dde7ee;margin-top:2px}
+.nfs-spot-tall b{font-size:1.45rem}
+.nfs27.nfs-motion .nfs-spot.nfs-rv{transform:none;clip-path:inset(0 0 100% 0 round 14px);transition:clip-path 1s var(--ease-out),opacity .6s;transition-delay:calc(var(--i,0)*90ms)}
+.nfs27.nfs-motion .nfs-spot.nfs-rv.is-in{clip-path:inset(0 0 0 0 round 14px)}
+@media (max-width:900px){.nfs-sponsor-grid{grid-template-columns:minmax(0,1fr)}}
+@media (max-width:560px){.nfs-spots{grid-template-rows:none}.nfs-spot-tall{grid-row:auto;grid-column:1/-1;min-height:260px}.nfs-spot{min-height:170px}.nfs-spot:last-child{grid-column:1/-1}}
+
+/* Sponsor form dialog */
+.nfs-dialog{border:0;padding:0;border-radius:var(--radius-lg);width:min(680px,100% - 24px);max-height:calc(100dvh - 24px);box-shadow:0 30px 70px -20px rgb(0 0 0/.55);font-family:var(--font)}
+.nfs-dialog::backdrop{background:rgb(13 34 55/.74)}
+.nfs-dialog[open]{animation:nfsUp .25s var(--ease-out)}
+@keyframes nfsUp{from{transform:translateY(14px);opacity:0}to{transform:none;opacity:1}}
+.nfs-dialog-in{padding:var(--s6) var(--s6) var(--s5);position:relative}
+.nfs-dialog h3{font-size:1.6rem;font-weight:800;color:var(--navy);padding-right:44px}
+.nfs-dialog p{color:var(--navy-80);margin-top:var(--s2);font-size:.98rem}
+.nfs-x{position:absolute;top:14px;right:14px;width:44px;height:44px;border:0;border-radius:10px;background:var(--steel-15);color:var(--navy);font-size:1.6rem;line-height:1;cursor:pointer}
+.nfs-x:hover{background:var(--navy-15)}
+.nfs-msform{display:block;width:100%;border:0;border-radius:12px;background:var(--white)}
+.nfs-msform-spo{height:min(64vh,720px);margin-top:var(--s4)}
+.nfs-fallback{font-size:.9rem;margin-top:var(--s3);color:var(--navy-60)}
+.nfs-fallback a{color:var(--navy);font-weight:700}
+
+/* ---------- Gallery ---------- */
+.nfs-gallery{background:var(--lb-15)}
+.nfs-gallery h2{max-width:22ch;margin-inline:auto}
+.nfs-gallery .nfs-lede{margin:var(--s4) auto 0}
+.nfs-gphotos{display:grid;grid-template-columns:1.25fr 1fr 1fr;gap:var(--s4);margin-top:var(--s7)}
+.nfs-gphotos img{width:100%;height:100%;aspect-ratio:4/3;object-fit:cover;border-radius:var(--radius-lg)}
+.nfs-video{max-width:860px;margin:var(--s7) auto 0}
+.nfs-video-frame{position:relative;aspect-ratio:16/9;border-radius:var(--radius-lg);overflow:hidden;background:var(--navy-deep)}
+.nfs-video-frame iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+.nfs-video figcaption{font-size:.9rem;color:var(--navy-60);margin-top:var(--s3);text-align:center}
+.nfs-gallery-link{margin-top:var(--s6);font-size:1.05rem;color:var(--navy)}
+.nfs-gallery-link a{color:var(--navy);font-weight:800;text-underline-offset:4px;text-decoration-color:var(--green);text-decoration-thickness:2px}
+@media (max-width:760px){.nfs-gphotos{grid-template-columns:minmax(0,1fr)}}
+
+/* ---------- Partners ---------- */
+.nfs-partner-h{font-size:.78rem;font-weight:800;letter-spacing:.18em;text-transform:uppercase;color:var(--green);margin:var(--s7) 0 var(--s4)}
+.nfs-plogos{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:var(--s4);list-style:none;margin:0;padding:0}
+.nfs-plogos li{display:flex}
+.nfs-plogos a,.nfs-plogos .nfs-ptile{flex:1;display:grid;place-items:center;min-height:128px;padding:var(--s5);background:var(--white);border:1px solid var(--navy-15);border-radius:var(--radius);text-decoration:none;transition:transform .2s var(--ease-out),box-shadow .2s var(--ease-out)}
+.nfs-plogos a:hover{transform:translateY(-3px);box-shadow:var(--shadow)}
+.nfs-plogos img{height:60px;width:auto;max-width:100%;object-fit:contain}
+.nfs-ptext{font-weight:800;color:var(--navy);text-align:center;line-height:1.3}
+.nfs-ptext span{display:block;font-weight:500;font-size:.9rem;color:var(--navy-80)}
+@media (max-width:860px){.nfs-plogos{grid-template-columns:repeat(2,minmax(0,1fr))}}
+
+/* ---------- Travel ---------- */
+.nfs-travel-grid{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:clamp(32px,5vw,64px);align-items:stretch}
+.nfs-info{list-style:none;margin:var(--s5) 0 0;padding:0}
+.nfs-info li{padding:var(--s5) 0;border-top:1px solid var(--navy-15)}
+.nfs-info li:first-child{border-top:0;padding-top:var(--s2)}
+.nfs-info b{display:block;font-size:.74rem;font-weight:800;letter-spacing:.18em;text-transform:uppercase;color:var(--green)}
+.nfs-info h3{font-size:1.25rem;font-weight:800;margin-top:var(--s1)}
+.nfs-info p{margin-top:var(--s1);font-size:.98rem}
+.nfs-map{border-radius:var(--radius-lg);overflow:hidden;min-height:400px;background:var(--steel-15)}
+.nfs-map iframe{width:100%;height:100%;min-height:400px;border:0;display:block}
+@media (max-width:860px){.nfs-travel-grid{grid-template-columns:minmax(0,1fr)}.nfs-map,.nfs-map iframe{min-height:300px}}
+
+/* ---------- FAQ ---------- */
+.nfs-faq{background:var(--steel-15)}
+.nfs-faq-grid{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.4fr);gap:clamp(32px,5vw,72px)}
+.nfs-faq-grid>div:first-child p{margin-top:var(--s4)}
+.nfs-faq-grid a{color:var(--navy);font-weight:700}
+.nfs-qa{border-top:1px solid var(--navy-15)}
+.nfs-qa:last-child{border-bottom:1px solid var(--navy-15)}
+.nfs-qa summary{list-style:none;cursor:pointer;display:flex;justify-content:space-between;align-items:center;gap:var(--s4);padding:var(--s5) 0;font-weight:800;font-size:1.1rem;color:var(--navy)}
+.nfs-qa summary::-webkit-details-marker{display:none}
+.nfs-qa summary::after{content:"";flex:none;width:12px;height:12px;border-right:2.5px solid var(--navy);border-bottom:2.5px solid var(--navy);transform:rotate(45deg) translate(-3px,-3px);transition:transform .2s var(--ease-out)}
+.nfs-qa[open] summary::after{transform:rotate(-135deg) translate(-3px,-3px)}
+.nfs-qa p{padding:0 0 var(--s5);max-width:62ch}
+@media (max-width:860px){.nfs-faq-grid{grid-template-columns:minmax(0,1fr)}}
+
+/* ---------- Register ---------- */
+.nfs-register{background:var(--navy);color:var(--white)}
+.nfs-reg-grid{display:grid;grid-template-columns:minmax(0,.85fr) minmax(0,1.15fr);gap:clamp(32px,5vw,64px);align-items:start}
+.nfs-reg-left{position:sticky;top:110px}
+.nfs-register h2{color:var(--white);font-size:clamp(2.4rem,4.6vw,3.4rem)}
+.nfs-register p{color:#dde7ee;font-size:1.08rem;line-height:1.7;margin-top:var(--s4)}
+.nfs-check{list-style:none;margin:var(--s4) 0 0;padding:0}
+.nfs-check li{position:relative;padding:6px 0 6px 26px;color:var(--white);font-size:1.03rem}
+.nfs-check li::before{content:"";position:absolute;left:0;top:14px;width:10px;height:10px;border-radius:50%;background:var(--gold)}
+.nfs-reg-meta{display:flex;align-items:center;gap:var(--s5);margin-top:var(--s6)}
+.nfs-datecard{flex:none;background:var(--white);color:var(--navy);border-radius:var(--radius);padding:var(--s3) var(--s5) var(--s4);text-align:center;box-shadow:0 18px 40px -22px rgb(0 0 0/.55)}
+.nfs-datecard b{display:block;font-size:.78rem;letter-spacing:.18em;text-transform:uppercase;font-weight:800}
+.nfs-datecard strong{display:block;font-size:3.8rem;font-weight:900;line-height:1;letter-spacing:-.04em}
+.nfs-datecard span{display:block;font-size:.8rem;font-weight:600;white-space:nowrap}
+.nfs-reg-meta p{margin:0;font-size:.98rem;min-width:0;overflow-wrap:anywhere}
+.nfs-reg-meta a{color:var(--white);font-weight:700}
+.nfs-formcard{background:var(--white);border-radius:var(--radius-lg);padding:var(--s6) var(--s5) var(--s4);color:var(--navy-80)}
+.nfs-formcard h3{font-size:1.5rem;font-weight:800}
+.nfs-formcard>p{color:var(--navy-80);font-size:.95rem;margin-top:var(--s1)}
+.nfs-msform-reg{height:1600px;margin-top:var(--s3)}
+@media (max-width:860px){.nfs-reg-grid{grid-template-columns:minmax(0,1fr)}.nfs-reg-left{position:static}.nfs-msform-reg{height:1900px}}
+
+/* ---------- Footer ---------- */
+.nfs-foot{background:var(--navy-deep);color:var(--lightblue);padding-block:var(--s7)}
+.nfs-foot-in{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:flex-start;gap:var(--s6)}
+.nfs-foot img{height:44px;width:auto}
+.nfs-foot p{font-size:.93rem;line-height:1.6}
+.nfs-foot-left p:first-of-type{margin-top:var(--s4)}
+.nfs-foot-right{text-align:right}
+.nfs-foot-nav{display:flex;flex-wrap:wrap;gap:var(--s2) var(--s5);justify-content:flex-end;margin-bottom:var(--s4)}
+.nfs-foot-nav a{color:var(--white);text-decoration:none;font-weight:600;font-size:.95rem}
+.nfs-foot-nav a:hover{text-decoration:underline;text-underline-offset:5px}
+.nfs-foot a{color:var(--white)}
+@media (max-width:640px){.nfs-lede,.nfs-hero-copy,.nfs-about-text p,.nfs-head2 p,.nfs-sponsor p,.nfs-register p,.nfs-step p{font-size:1rem;line-height:1.6}.nfs-about-text h2,.nfs-h2{letter-spacing:-.02em}}
+@media (max-width:700px){.nfs-foot{padding-block:40px 32px}.nfs-foot-in{flex-direction:column;gap:var(--s5)}.nfs-foot-left,.nfs-foot-right{width:100%}.nfs-foot-right{text-align:left}.nfs-foot-nav{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:var(--s3) var(--s4);padding-block:var(--s5);margin-bottom:var(--s5);border-block:1px solid rgb(255 255 255/.14)}.nfs-foot p{font-size:.9rem}.nfs-foot-right p+p{margin-top:var(--s2)}.nfs-foot a{overflow-wrap:anywhere}}
+
+/* ---------- Review mode (?review): outlines items that still need Claire's OK ---------- */
+.nfs27.is-review [data-pending]{outline:2px dashed var(--gold);outline-offset:4px;position:relative}
+.nfs27.is-review [data-pending]::after{content:"Needs Claire's OK";position:absolute;top:-12px;right:-6px;background:var(--gold);color:var(--navy);font:800 10px/1 var(--font);letter-spacing:.06em;text-transform:uppercase;padding:4px 6px;border-radius:4px;z-index:5;pointer-events:none}
+.nfs27.is-review li[data-pending]::after,.nfs27.is-review summary [data-pending]::after{top:-10px}
+
+/* ---------- Motion layer (Dec 3). Transform + opacity only; off for reduced motion. ----------
+   1. Hero entrance: one short staggered sequence on load.
+   2. Reveal once: sections rise 18px into place as they enter (IntersectionObserver).
+   3. Header progress: a gold line travels along the green header rule as you read.
+   4. Agenda route: the schedule is drawn as a route; gold markers number the stops. */
+.nfs-progress{position:absolute;left:0;right:0;bottom:-3px;height:3px;background:var(--gold);transform-origin:0 50%;transform:scaleX(0);pointer-events:none;display:none}
+@supports (animation-timeline:scroll()){
+  .nfs27.nfs-motion .nfs-progress{display:block;animation:nfs-grow linear both;animation-timeline:scroll(root)}
+}
+@keyframes nfs-grow{to{transform:scaleX(1)}}
+
+.nfs27.nfs-motion .nfs-hero-img img{animation:nfs-settle 1.8s var(--ease-out) both}
+.nfs27.nfs-motion .nfs-hero-in>*{animation:nfs-rise .8s var(--ease-out) both;animation-delay:calc(var(--i,0)*70ms)}
+.nfs-hero-in>:nth-child(2){--i:1}.nfs-hero-in>:nth-child(3){--i:2}.nfs-hero-in>:nth-child(4){--i:3}
+.nfs-hero-in>:nth-child(5){--i:4}.nfs-hero-in>:nth-child(6){--i:5}.nfs-hero-in>:nth-child(7){--i:5}.nfs-hero-in>:nth-child(n+8){--i:6}
+@keyframes nfs-rise{from{opacity:0;transform:translateY(16px)}}
+@keyframes nfs-settle{from{transform:scale(1.07)}}
+
+.nfs27.nfs-motion .nfs-rv{opacity:0;transform:translateY(14px);transition:opacity .62s var(--ease-out),transform .62s var(--ease-out);transition-delay:calc(var(--i,0)*70ms)}
+/* One reveal wipe (scroll-craft "reveal"): the Petaluma photo uncovers from the bottom, used once and big. */
+.nfs27.nfs-motion .nfs-about-photo img{clip-path:inset(100% 0 0 0 round 16px);transition:clip-path 1.1s var(--ease-out) .1s}
+.nfs27.nfs-motion .nfs-about-photo.is-in img{clip-path:inset(0 0 0 0 round 16px)}
+.nfs27.nfs-motion .nfs-rv.is-in{opacity:1;transform:none}
+
+.nfs-countdown{display:inline-flex;align-items:center;gap:.5em;margin-top:var(--s4);font-size:.8rem;font-weight:800;letter-spacing:.14em;text-transform:uppercase;color:var(--navy);background:var(--gold-15);padding:.45em .8em;border-radius:6px}
+.nfs-countdown::before{content:"";width:8px;height:8px;border-radius:50%;background:var(--green)}
+.nfs-btn-gold:hover{transform:translateY(-1px)}
+
+@media (prefers-reduced-motion:reduce){
+  html{scroll-behavior:auto}
+  .nfs27 *,.nfs27 *::before,.nfs27 *::after{transition-duration:.01ms!important;animation-duration:.01ms!important}
+  .nfs-evening:hover img{transform:none}
+}
+</style><link rel="stylesheet" href="../program.css"><link rel="stylesheet" href="print.css">
+
+<!-- ================= HEADER ================= -->
+<header class="nfs-head" id="nfs-head">
+  <span class="nfs-progress" aria-hidden="true"></span>
+  <div class="nfs-head-in">
+    <a class="nfs-logo" href="#top" aria-label="NorCal Fleet Summit 27, back to top">
+      <img src="../assets/logo-reversed.svg" alt="NorCal Fleet Summit 27" width="165" height="40">
+    </a>
+    <nav class="nfs-nav" aria-label="Page sections">
+      <a href="#about">About</a><a href="#agenda">Agenda</a><a href="#sponsor">Sponsor</a><a href="#travel">Travel</a><a href="#faq">FAQ</a>
+    </nav>
+    <div class="nfs-head-right">
+      <a class="nfs-btn nfs-btn-gold" href="#register">Register here</a>
+      <button class="nfs-menu-btn" type="button" aria-expanded="false" aria-controls="nfs-mobile" aria-label="Open menu">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><path class="nfs-m-open" d="M4 7h16M4 12h16M4 17h16"/><path class="nfs-m-close" d="M6 6l12 12M18 6L6 18" style="display:none"/></svg>
+      </button>
+    </div>
+  </div>
+  <nav class="nfs-mobile" id="nfs-mobile" aria-label="Page sections">
+    <a href="#about">About</a><a href="#agenda">Agenda</a><a href="#sponsor">Sponsor</a><a href="#travel">Travel</a><a href="#faq">FAQ</a>
+    <a class="nfs-btn nfs-btn-gold" href="#register">Register here</a>
+  </nav>
+</header>
+
+<main>
+<!-- ================= HERO ================= -->
+<section class="spread" aria-labelledby="nfs-title">
+<div class="nfs-wrap">
+<div class="dateline"><strong>First annual</strong><span class="nfs-pill">Thursday, March 25, 2027</span><strong>Citrus Heights Event Center</strong></div>
+<h1 id="nfs-title" aria-label="NorCal Fleet Summit 27"><svg viewBox="0 0 548 100" aria-hidden="true"><text x="0" y="96" font-size="105" textLength="548" lengthAdjust="spacingAndGlyphs">NORCAL FLEET</text></svg><svg viewBox="0 0 306 100" aria-hidden="true"><text x="0" y="96" font-size="105" textLength="306" lengthAdjust="spacingAndGlyphs">SUMMIT</text></svg><svg viewBox="0 0 100 100" aria-hidden="true"><polygon fill="#FFC107" points="100.00,50.00 91.48,56.57 97.55,65.45 87.42,69.07 90.45,79.39 79.70,79.70 79.39,90.45 69.07,87.42 65.45,97.55 56.57,91.48 50.00,100.00 43.43,91.48 34.55,97.55 30.93,87.42 20.61,90.45 20.30,79.70 9.55,79.39 12.58,69.07 2.45,65.45 8.52,56.57 0.00,50.00 8.52,43.43 2.45,34.55 12.58,30.93 9.55,20.61 20.30,20.30 20.61,9.55 30.93,12.58 34.55,2.45 43.43,8.52 50.00,0.00 56.57,8.52 65.45,2.45 69.07,12.58 79.39,9.55 79.70,20.30 90.45,20.61 87.42,30.93 97.55,34.55 91.48,43.43"/><text x="50" y="71" text-anchor="middle" font-size="49" transform="rotate(-10 50 50)">27</text></svg></h1>
+<div class="frames" role="group" aria-label="Explore Fleet Academy photos"><button type="button" aria-pressed="true" aria-label="Show Vehicle displays photo"><img src="https://norcalcleancities.org/wp-content/uploads/2026/11/nccc-summit-hero-ridedrive.jpg" alt="" fetchpriority="high"><span>01</span><b>Vehicle displays</b><i aria-hidden="true">+</i></button>
+<button type="button" aria-pressed="false" aria-label="Show Education sessions photo"><img src="../assets/expect-sessions.jpg" alt="" ><span>02</span><b>Education sessions</b><i aria-hidden="true">+</i></button>
+<button type="button" aria-pressed="false" aria-label="Show Interactive panels photo"><img src="../assets/expect-panels.jpg" alt="" ><span>03</span><b>Interactive panels</b><i aria-hidden="true">+</i></button>
+<button type="button" aria-pressed="false" aria-label="Show Networking photo"><img src="../assets/expect-networking.jpg" alt="" ><span>04</span><b>Networking</b><i aria-hidden="true">+</i></button>
+</div>
+<div class="action"><div><p>Free for public and private fleets</p><details class="nfs-cal">
+      <summary><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><rect x="3.5" y="5" width="17" height="15.5" rx="2.5"/><path d="M3.5 10h17M8 3v4M16 3v4"/></svg>Add to calendar</summary>
+      <div class="nfs-cal-menu">
+        <a href="https://calendar.google.com/calendar/render?action=TEMPLATE&amp;text=NorCal+Fleet+Summit+27&amp;dates=20270325%2F20270326&amp;location=Citrus+Heights+Event+Center%2C+6300+Fountain+Square+Drive%2C+Citrus+Heights%2C+CA+95621&amp;details=Welcome+Reception+the+evening+of+March+24.+Details%3A+https%3A%2F%2Fnorcalcleancities.org%2Ffleet-summit%2F" target="_blank" rel="noopener">Google Calendar</a>
+        <a href="https://outlook.office.com/calendar/0/deeplink/compose?subject=NorCal+Fleet+Summit+27&amp;startdt=2027-03-25&amp;enddt=2027-03-26&amp;allday=true&amp;location=Citrus+Heights+Event+Center%2C+6300+Fountain+Square+Drive%2C+Citrus+Heights%2C+CA+95621&amp;body=Welcome+Reception+the+evening+of+March+24.+Details%3A+https%3A%2F%2Fnorcalcleancities.org%2Ffleet-summit%2F" target="_blank" rel="noopener">Outlook on the web</a>
+        <a href="../assets/NorCal-Fleet-Summit-27.ics" download>Apple Calendar or Outlook app<small>Downloads a calendar file</small></a>
+      </div>
+    </details></div><div class="nfs-btns">
+      <a class="nfs-btn nfs-btn-gold" href="#register">Register here</a>
+      <button class="nfs-btn nfs-btn-line" type="button" data-open-sponsor>Become a sponsor</button>
+    </div>
+</div>
+</div></section>
+<script>
+const frames = document.querySelectorAll('.frames button');
+frames.forEach(frame => frame.addEventListener('click', () => {
+ const target = frame.getAttribute('aria-pressed')==='true' ? frame.nextElementSibling || frames[0] : frame;
+ frames.forEach(item => item.setAttribute('aria-pressed', String(item === target)));
+}));
+</script>
+<!-- ================= SPONSORED BY  (EDIT: SPONSORS) ================= -->
+<section class="nfs-sponsors" aria-label="Sponsors">
+  <div class="nfs-wrap nfs-sponsors-in">
+    <span class="nfs-sponsors-label">Sponsored by</span>
+    <a class="nfs-geotab" href="https://www.geotab.com/" target="_blank" rel="noopener"><img src="https://norcalcleancities.org/wp-content/uploads/2026/11/nccc-summit-sponsor-geotab.jpg" alt="Geotab" height="40"></a>
+    <a class="nfs-slogo" href="https://www.advantageone.tech/" target="_blank" rel="noopener"><img src="https://norcalcleancities.org/wp-content/uploads/2026/11/nccc-summit-sponsor-advantage-one.png" alt="Advantage One" height="40"></a>
+  </div>
+</section>
+
+<!-- ================= ABOUT ================= -->
+<section class="nfs-section nfs-about" id="about" aria-labelledby="nfs-about-h">
+  <div class="nfs-wrap">
+    <div class="nfs-about-grid">
+      <div class="nfs-about-text">
+        <span class="nfs-eyebrow">About the summit</span>
+        <h2 id="nfs-about-h">Where Northern California's fleets come together to learn, connect and lead</h2>
+        <p>From the introduction of new vehicles, fuels, and funding opportunities to tools and software that analyze fleet data in real time, fleets have more ways than ever to cut costs, reduce emissions, and increase their efficiency. The NorCal Fleet Summit brings public and private fleet managers, industry professionals, and community organizations together for a day of practical sessions on these topics and more. Learn about clean and alternative fuels, state and local funding opportunities, tools that increase efficiency and productivity, practical AI software, building leadership and culture at your organization, and growing your workforce.</p>
+        <p>Expect to learn from peers who are managing their fleets in new and innovative ways, organizations who are supporting community mobility, and vehicles that are using the latest technology to run cleaner and more efficiently. There will also be plenty of time to connect with fleet managers, public agencies, utilities, and industry partners from across the region. The Summit builds on multiple years of NorCal Clean Cities' Fleet Academy workshops with input from partners in the fleet community.</p>
+      </div>
+      <figure class="nfs-about-photo">
+        <img src="../assets/petaluma-group.jpg" alt="Fleet managers, partners and NorCal Clean Cities staff together at the evening reception of the 2026 Fleet Academy in Petaluma" loading="lazy">
+        <figcaption>Fleet Academy 2026, Petaluma. Photo: Jonah Kunis Photography</figcaption>
+      </figure>
+    </div>
+    <div class="nfs-facts has-cost">
+      <div class="nfs-fact"><b>When</b><strong>Thursday, March 25, 2027</strong><span>Welcome Reception the night before</span></div>
+      <div class="nfs-fact"><b>Where</b><strong>Citrus Heights Event Center</strong><span>6300 Fountain Square Dr, Citrus Heights</span></div>
+      <div class="nfs-fact"><b>Who</b><strong>Fleet decision-makers</strong><span>Public and private fleets, transportation agencies, utilities, mobility organizations and nonprofits, and industry professionals</span></div>
+      <div class="nfs-fact"><b>Hosted by</b><strong>NorCal Clean Cities</strong><span>A U.S. DOE Clean Cities and Communities coalition</span></div>
+      <div class="nfs-fact" data-pending><b>Cost</b><strong>Free for fleets</strong><span>Non-sponsoring suppliers $500</span></div>
+    </div>
+  <div class="nfs-topics">
+      <div class="nfs-topic">
+        <h3>Clean fuels and funding</h3>
+        <ul><li>EVs and charging</li><li>Renewable and alternative fuels</li><li>Funding, grants and incentives</li><li>Regulations and compliance</li><li>Transit, school bus and mobility</li></ul>
+      </div>
+      <div class="nfs-topic">
+        <h3>Efficiency and operations</h3>
+        <ul><li>Total cost of ownership</li><li>Right-sizing and utilization</li><li>Procurement and acquisition</li><li>Upfitting and specialty vehicles</li><li>Maintenance and shop operations</li></ul>
+      </div>
+      <div class="nfs-topic">
+        <h3>People and technology</h3>
+        <ul><li>Leadership, people and culture</li><li>Technician recruitment and retention</li><li>Practical AI for fleets</li><li>Telematics and fleet data</li><li>Budgeting and the business case</li></ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= WHAT TO EXPECT ================= -->
+<section class="nfs-section nfs-expect" aria-labelledby="nfs-expect-h">
+  <div class="nfs-wrap">
+    <div class="nfs-head2">
+      <div><span class="nfs-eyebrow">What to expect</span><h2 class="nfs-h2" id="nfs-expect-h">A full day built for fleet decision-makers</h2></div>
+      <p>One day, one summit, everything you need to plan your fleet's next step towards running cleaner and more efficiently: practical sessions, open panels featuring industry experts, the newest electric vehicles, and two evening receptions to meet the people behind them.</p>
+    </div>
+    <div class="nfs-story">
+      <div class="nfs-story-media" aria-hidden="true">
+        <figure class="is-on"><img src="../assets/expect-sessions.jpg" alt="" loading="lazy"></figure>
+        <figure><img src="../assets/expect-panels.jpg" alt="" loading="lazy"></figure>
+        <figure><img src="../assets/expect-vehicles.jpg" alt="" loading="lazy"></figure>
+        <figure><img src="../assets/expect-networking.jpg" alt="" loading="lazy"></figure>
+        <span class="nfs-story-count"><b data-story-n>01</b> / 04</span>
+      </div>
+      <ol class="nfs-story-steps">
+        <li class="nfs-step is-on"><img class="nfs-step-img" src="../assets/expect-sessions.jpg" alt="A speaker presents to fleet managers at a NorCal Fleet Academy session" loading="lazy"><span class="nfs-step-n">01</span><div><h3>Education sessions</h3><p>Fleet-focused presentations on topics including clean and alternative fuels, state and local funding opportunities, CARB ACF compliance, increased efficiency through practical AI, and building your transportation workforce.</p></div></li>
+        <li class="nfs-step"><img class="nfs-step-img" src="../assets/expect-panels.jpg" alt="Four fleet experts on a panel take questions at a NorCal Fleet Academy event" loading="lazy"><span class="nfs-step-n">02</span><div><h3>Interactive panels</h3><p>Panels and open discussions with fleet managers, utilities, and industry experts, including an OEM Manufacturers Panel and a Women in Transportation panel. Bring your questions.</p></div></li>
+        <li class="nfs-step"><img class="nfs-step-img" src="../assets/expect-vehicles.jpg" alt="Two attendees stand beside an electric utility truck at a NorCal Fleet Academy vehicle display" loading="lazy"><span class="nfs-step-n">03</span><div><h3>Vehicle displays</h3><p>See the latest clean vehicles up close and talk with the people who build, sell and service them.</p></div></li>
+        <li class="nfs-step"><img class="nfs-step-img" src="../assets/expect-networking.jpg" alt="Two attendees smile at a NorCal Fleet Academy evening reception" loading="lazy"><span class="nfs-step-n">04</span><div><h3>Networking</h3><p>Join us for two receptions hosted by Geotab and Advantage One: a Welcome Reception on March 24 at Drakes: The Barn in West Sacramento and a Networking Reception following the summit on March 25 at Out of Bounds Brewing in Folsom. More information on the events will be provided upon registration.</p></div></li>
+      </ol>
+    </div>
+    <div class="nfs-cta-row"><a class="nfs-btn nfs-btn-gold" href="#register">Register here</a></div>
+  </div>
+</section>
+
+<!-- ================= AGENDA  (EDIT: SCHEDULE) ================= -->
+<section id="agenda" aria-labelledby="nfs-agenda-h">
+  <div class="nfs-wrap nfs-agenda-grid">
+        <div class="nfs-agenda-lead">
+          <span class="nfs-eyebrow">Schedule &amp; agenda</span>
+          <h2 class="nfs-h2" id="nfs-agenda-h">The day at a glance</h2>
+          <p class="nfs-agenda-date">Thursday, March 25, 2027<span>Citrus Heights Event Center, 6300 Fountain Square Drive</span></p>
+          <div class="meter" aria-hidden="true"><span></span><b></b></div><p class="nfs-countdown" data-countdown hidden></p>
+          <p class="nfs-note">Schedule is subject to change.</p>
+        </div>
+        <div class="nfs-agenda-list">
+          <!-- EDIT: SCHEDULE  one <li> per session -->
+          <aside id="welcome" class="nfs-eve-card" aria-label="Welcome Reception, the night before">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5z"/></svg>
+            <div><span class="nfs-eve-k">The night before</span><p>Join us the night before, <b>Wednesday, March 24</b>, for the Welcome Reception at Drakes: The Barn in West Sacramento, hosted by Geotab and Advantage One.</p></div>
+          </aside>
+      <div class="nfs-road-bar">
+        <div class="nfs-road-filter" role="group" aria-label="Filter Thursday’s sessions by start time" hidden>
+          <button type="button" data-filter="all" aria-pressed="true">All</button>
+          <button type="button" data-filter="morning" aria-pressed="false">Morning</button>
+          <button type="button" data-filter="afternoon" aria-pressed="false">Afternoon</button>
+          <button type="button" data-filter="evening" aria-pressed="false">Evening</button>
+        </div>
+        <output aria-live="polite" aria-atomic="true">14 sessions</output>
+      </div>
+      <ol class="nfs-sched" role="list" aria-label="Thursday, March 25">
+        <li data-period="morning">
+          <div class="nfs-time"><time datetime="08:00">8:00 <small>AM</small></time> <span>to <time datetime="09:00">9:00 <small>AM</small></time></span></div>
+          <div><h3>Check-in and displays</h3><p>Vehicle displays open on the lot with hot coffee and breakfast pastries.</p></div>
+        </li>
+        <li data-period="morning">
+          <div class="nfs-time"><time datetime="09:00">9:00 <small>AM</small></time></div>
+          <div><h3>Welcome</h3><p>Setting the stage for the day</p></div>
+        </li>
+        <li data-period="morning">
+          <div class="nfs-time"><time datetime="09:15">9:15 <small>AM</small></time></div>
+          <div><h3>Keynote Speaker</h3><p>Kick the day off with our Keynote Speaker.</p></div>
+        </li>
+        <li data-period="morning">
+          <div class="nfs-time"><time datetime="10:00">10:00 <small>AM</small></time></div>
+          <div><h3>Opening Panel</h3><p>Interactive panel on the newest fleet technologies.</p></div>
+        </li>
+        <li data-period="morning">
+          <div class="nfs-time"><time datetime="10:45">10:45 <small>AM</small></time></div>
+          <div><h3>Coffee Break</h3><p>Grab a coffee and a snack and network with other attendees or visit vehicle displays.</p></div>
+        </li>
+        <li data-period="morning">
+          <div class="nfs-time"><time datetime="11:10">11:10 <small>AM</small></time></div>
+          <div><h3>Morning Breakout Sessions</h3><p>Panels and presentations on new vehicle technology, charging, and infrastructure.</p></div>
+        </li>
+        <li data-period="afternoon">
+          <div class="nfs-time"><time datetime="12:00">12:00 <small>PM</small></time></div>
+          <div><h3>Lunch</h3><p>Lunch from a local restaurant provided for all attendees.</p></div>
+        </li>
+        <li data-period="afternoon">
+          <div class="nfs-time"><time datetime="13:15">1:15 <small>PM</small></time> <span>to <time datetime="14:00">2:00 <small>PM</small></time></span></div>
+          <div><h3>Afternoon Breakout Sessions</h3><p>Panels and presentations on funding opportunities, planning and operations, and leadership and culture.</p></div>
+        </li>
+        <li data-period="afternoon">
+          <div class="nfs-time"><time datetime="14:05">2:05 <small>PM</small></time> <span>to <time datetime="14:50">2:50 <small>PM</small></time></span></div>
+          <div><h3>Afternoon Breakout Sessions</h3><p>Panels and presentations on current policy updates in the fleet space.</p></div>
+        </li>
+        <li data-period="afternoon">
+          <div class="nfs-time"><time datetime="14:55">2:55 <small>PM</small></time></div>
+          <div><h3>Break</h3><p>An opportunity for networking and a snack.</p></div>
+        </li>
+        <li data-period="afternoon">
+          <div class="nfs-time"><time datetime="15:10">3:10 <small>PM</small></time></div>
+          <div><h3>Afternoon Breakout Sessions</h3><p>Panels and presentations on clean mobility and workforce development.</p></div>
+        </li>
+        <li data-period="afternoon">
+          <div class="nfs-time"><time datetime="16:00">4:00 <small>PM</small></time></div>
+          <div><h3>Closing General Session</h3><p>One more session to complete the day.</p></div>
+        </li>
+        <li data-period="afternoon">
+          <div class="nfs-time"><time datetime="16:45">4:45 <small>PM</small></time></div>
+          <div><h3>Closing Remarks and Thank You</h3><p>Wrap up the day with us.</p></div>
+        </li>
+        <li id="folsom" data-period="evening">
+          <div class="nfs-time"><time datetime="17:00">5:00 <small>PM</small></time></div>
+          <div><h3>Networking Reception at Out of Bounds Brewing in Folsom</h3><p>Meet for a drink, a bite, and an opportunity to keep the conversation going.</p></div>
+        </li>
+      </ol>
+          <div class="nfs-agenda-extra" data-pending>
+          <span>Speakers announced soon.</span>
+          <a href="mailto:claurentine@norcalcleancities.org?subject=NorCal%20Fleet%20Summit%3A%20topic%20idea">Suggest a topic</a>
+        </div>
+    </div>
+  </div>
+  <script>
+  (function(){
+    const agenda = document.getElementById('agenda');
+    const filters = agenda.querySelector('.nfs-road-filter');
+    const stops = agenda.querySelectorAll('.nfs-sched li');
+    const buttons = filters.querySelectorAll('button');
+    buttons.forEach(button => button.addEventListener('click', () => {
+      const period = button.dataset.filter;
+      buttons.forEach(b => b.setAttribute('aria-pressed', String(b === button)));
+      let count = 0;
+      stops.forEach(stop => {
+        stop.hidden = period !== 'all' && stop.dataset.period !== period;
+        if (!stop.hidden) count++;
+      });
+      agenda.querySelector('.nfs-road-bar output').textContent = count + (count === 1 ? ' session' : ' sessions');
+    }));
+    filters.hidden = false;
+
+  })();
+  </script>
+  <div class="nfs-wrap nfs-agenda-after">
+    <h3 id="receptions" class="nfs-evenings-h">After hours</h3>
+    <div class="nfs-evenings">
+      <article class="nfs-evening">
+        <img src="https://norcalcleancities.org/wp-content/uploads/2026/11/fleet-academy-sonoma-2026-sunset.jpg" alt="Guests gather at sunset at a NorCal Fleet Academy evening reception" loading="lazy">
+        <div class="nfs-evday">24<span>Mar<br>Wed</span></div>
+        <div class="nfs-evfoot"><b>Evening reception</b><h3>Welcome Reception</h3><p>Drakes: The Barn, West Sacramento · Hosted by Geotab and Advantage One</p></div>
+      </article>
+      <article class="nfs-evening">
+        <img src="https://norcalcleancities.org/wp-content/uploads/2026/11/fleet-academy-sonoma-2026-team.jpg" alt="Attendees and staff at a NorCal Fleet Academy evening reception" loading="lazy">
+        <div class="nfs-evday">25<span>Mar<br>Thu</span></div>
+        <div class="nfs-evfoot"><b>Evening reception</b><h3>Networking Reception</h3><p>Out of Bounds Brewing, Folsom · 5:00 PM · Hosted by Geotab and Advantage One</p></div>
+      </article>
+    </div>
+    <div class="nfs-cta-row"><a class="nfs-btn nfs-btn-gold" href="#register">Register here</a></div>
+  </div>
+</section>
+
+<!-- ================= SPONSOR ================= -->
+<section class="nfs-section nfs-sponsor nfs-on-navy" id="sponsor" aria-labelledby="nfs-sponsor-h">
+  <div class="nfs-wrap nfs-sponsor-grid">
+    <div class="nfs-sponsor-copy">
+      <span class="nfs-eyebrow">Sponsor</span>
+      <h2 class="nfs-h2" id="nfs-sponsor-h">Become a sponsor</h2>
+      <p>Put your organization in front of public and private fleet managers, industry partners and agencies from across Northern California.</p>
+      <p>Bring a vehicle to the display lot or meet fleet teams at an exhibit table. Let us know what interests you and we’ll follow up.</p><div class="nfs-btns"><button class="nfs-btn nfs-btn-gold" type="button" data-open-sponsor>Sponsor interest form</button></div>
+      <p class="nfs-small">Supplier or consultant who isn’t sponsoring? You’re welcome to attend as a NorCal Clean Cities member, starting at $500. That covers both evening events, the summit and a 2027 annual membership.</p>
+<p class="nfs-small">Affiliate membership includes your logo on our website, in our biweekly newsletter and on workshop handouts, plus access to our members-only site. For higher membership levels, contact <a href="mailto:admin@norcalcleancities.org">admin@norcalcleancities.org</a>.</p>
+    </div>
+    <img class="packmat" src="../assets/sponsor-vehicle.jpg" loading="lazy" alt="Packmat truck on display at Fleet Academy">
+  </div>
+</section>
+
+<dialog class="nfs-dialog" id="sponsor-form" aria-labelledby="nfs-spo-h">
+  <div class="nfs-dialog-in">
+    <button class="nfs-x" type="button" data-close aria-label="Close the form">&times;</button>
+    <h3 id="nfs-spo-h">Sponsor interest form</h3>
+    <p>Tell us a little about your organization and we'll reach out with sponsorship options.</p>
+    <a class="nfs-btn nfs-btn-gold" target="_blank" rel="noopener" href="https://forms.cloud.microsoft/Pages/ResponsePage.aspx?id=gNXb7x1_oEOPnc2j8Np0GsajpoDJJGFNni8ep2lWUBVUM0EzOFhIVzlCWlhWUEs2RDJKMTNLVFVVRi4u">Open sponsor interest form ↗</a>
+  </div>
+</dialog>
+
+<!-- ================= FLEET ACADEMY GALLERY ================= -->
+<section class="nfs-section nfs-gallery nfs-center" aria-labelledby="nfs-gallery-h">
+  <div class="nfs-wrap">
+    <span class="nfs-eyebrow">From our Fleet Academy events</span>
+    <h2 class="nfs-h2" id="nfs-gallery-h">Built on years of Fleet Academy workshops</h2>
+    <p class="nfs-lede">Our Fleet Academy workshops have brought fleet managers together across Northern California. The summit brings it all into one day.</p>
+    <div class="nfs-gphotos">
+      <img src="https://norcalcleancities.org/wp-content/uploads/2026/11/fleet-academy-sonoma-2026-session.jpg" alt="Fleet managers listen to a presentation at a NorCal Fleet Academy session" loading="lazy">
+      <img src="https://norcalcleancities.org/wp-content/uploads/2026/11/fleet-academy-sonoma-2026-test-drive.jpg" alt="An attendee test drives an electric SUV at a NorCal Fleet Academy ride and drive" loading="lazy">
+      <img src="https://norcalcleancities.org/wp-content/uploads/2026/11/fleet-academy-sonoma-2026-panel.jpg" alt="A panel of fleet experts takes questions at a NorCal Fleet Academy event" loading="lazy">
+    </div>
+    <figure class="nfs-video">
+      <div class="nfs-video-frame"><iframe src="https://www.youtube-nocookie.com/embed/sbHtYvvjsHk" title="Highlight reel from the Fleet Academy event in Petaluma, CA" loading="lazy" allow="accelerometer; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe></div>
+      <figcaption>Highlight reel from our Fleet Academy event in Petaluma, CA</figcaption>
+    </figure>
+    <p class="nfs-gallery-link">Photos from our last Fleet Academy in Petaluma: <a href="https://jonahkunisphotography.pixieset.com/fleetacademyevent2026/" target="_blank" rel="noopener">see the full gallery by Jonah Kunis Photography</a></p>
+  </div>
+</section>
+
+<!-- ================= PARTNERS  (EDIT: PARTNERS) ================= -->
+<section class="nfs-section" aria-labelledby="nfs-partners-h">
+  <div class="nfs-wrap">
+    <div class="nfs-center">
+      <span class="nfs-eyebrow">In partnership with</span>
+      <h2 class="nfs-h2" id="nfs-partners-h">Partnering coalitions and organizations</h2>
+      <p class="nfs-lede" style="margin:16px auto 0">Clean Cities coalitions from across the West, plus the organizations that support fleets every day.</p>
+    </div>
+    <h3 class="nfs-partner-h">Clean Cities coalitions</h3>
+    <ul class="nfs-plogos">
+      <li><a href="https://www.svcleancities.org/" target="_blank" rel="noopener"><img src="https://norcalcleancities.org/wp-content/uploads/2026/11/nccc-summit-partner-svcc.png" alt="Silicon Valley Clean Cities" loading="lazy"></a></li>
+      <li><a href="https://eastbaycleancities.wildapricot.org/" target="_blank" rel="noopener"><img src="https://norcalcleancities.org/wp-content/uploads/2026/11/nccc-summit-partner-east-bay.png" alt="East Bay Clean Cities" loading="lazy"></a></li>
+      <li><div class="nfs-ptile"><p class="nfs-ptext">Greater Nevada<span>Clean Cities Coalition</span></p></div></li>
+      <li><a href="https://www.cwcleancities.org/" target="_blank" rel="noopener"><img src="https://norcalcleancities.org/wp-content/uploads/2026/11/nccc-summit-partner-columbia-willamette.png" alt="Columbia-Willamette Clean Cities" loading="lazy"></a></li>
+      <li><a href="https://www.wwcleancities.org/" target="_blank" rel="noopener"><img src="https://norcalcleancities.org/wp-content/uploads/2026/11/nccc-summit-partner-western-washington.png" alt="Western Washington Clean Cities and Communities" loading="lazy"></a></li>
+      <li><a href="https://www.wrcog.us/programs/clean-cities-coalition/" target="_blank" rel="noopener"><img src="https://norcalcleancities.org/wp-content/uploads/2026/11/nccc-summit-partner-western-riverside.png" alt="Western Riverside County Clean Cities Coalition" loading="lazy"></a></li>
+      <li><a href="https://cleancitieslongbeach.org/" target="_blank" rel="noopener"><img src="https://norcalcleancities.org/wp-content/uploads/2026/11/nccc-summit-partner-long-beach.png" alt="Long Beach Clean Cities" loading="lazy"></a></li>
+      <li><a href="https://www.c-5.org/" target="_blank" rel="noopener"><img src="https://norcalcleancities.org/wp-content/uploads/2026/11/nccc-summit-partner-central-coast.png" alt="Central Coast Clean Cities Coalition" loading="lazy"></a></li>
+    </ul>
+    <h3 class="nfs-partner-h">Partner organizations</h3>
+    <ul class="nfs-plogos">
+      <li><a href="https://memafleet.org/" target="_blank" rel="noopener"><img src="https://norcalcleancities.org/wp-content/uploads/2026/03/Logo-MEMA.jpg" alt="MEMA" loading="lazy"></a></li>
+      <li><a href="https://www.nafa.org/" target="_blank" rel="noopener"><img src="https://norcalcleancities.org/wp-content/uploads/2026/03/Nafa-Logo.jpg" alt="NAFA Fleet Management Association" loading="lazy"></a></li>
+    </ul>
+  </div>
+</section>
+
+<!-- ================= TRAVEL ================= -->
+<section class="nfs-section nfs-travel" id="travel" aria-labelledby="nfs-travel-h" style="padding-top:0">
+  <div class="nfs-wrap nfs-travel-grid">
+    <div>
+      <span class="nfs-eyebrow">Travel &amp; accommodations</span>
+      <h2 class="nfs-h2" id="nfs-travel-h">Getting there</h2>
+      <ul class="nfs-info">
+        <li><b>Venue</b><h3>Citrus Heights Event Center</h3><p>6300 Fountain Square Drive, Citrus Heights, CA 95621</p></li>
+        <li><b>Accommodations</b><h3>Hotel options</h3><p>Hotel options will be provided to all registrants. Details will also be posted here.</p></li>
+        <li><b>Getting there</b><h3>Easy to reach</h3><p>About 20 minutes northeast of downtown Sacramento. Sacramento International Airport (SMF) is the closest airport. Parking details coming soon.</p></li>
+      </ul>
+      <div class="nfs-btns" style="margin-top:8px"><a class="nfs-btn nfs-btn-navy" href="https://www.google.com/maps/search/?api=1&amp;query=Citrus+Heights+Event+Center+6300+Fountain+Square+Drive" target="_blank" rel="noopener">Open in Google Maps</a></div>
+    </div>
+    <div class="nfs-map"><iframe title="Map: Citrus Heights Event Center, 6300 Fountain Square Drive, Citrus Heights, CA" src="https://www.google.com/maps?q=Citrus+Heights+Event+Center,+6300+Fountain+Square+Dr,+Citrus+Heights,+CA+95621&amp;output=embed" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe></div>
+  </div>
+  <div class="nfs-wrap nfs-cta-row"><a class="nfs-btn nfs-btn-gold" href="#register">Register here</a></div>
+</section>
+
+<!-- ================= FAQ  (EDIT: FAQ) ================= -->
+<section class="nfs-section nfs-faq" id="faq" aria-labelledby="nfs-faq-h">
+  <div class="nfs-wrap nfs-faq-grid">
+    <div>
+      <span class="nfs-eyebrow">FAQ</span>
+      <h2 class="nfs-h2" id="nfs-faq-h">Questions, answered</h2>
+      <p>Something else on your mind? Email <a href="mailto:claurentine@norcalcleancities.org">claurentine@norcalcleancities.org</a> and we'll get back to you.</p>
+    </div>
+    <div>
+      <details class="nfs-qa"><summary>Who should attend?</summary><p>Anyone who manages, plans or funds a fleet, including cities, counties, school districts, transit and utilities, plus private fleets of any size. Shop and operations leaders, procurement and sustainability staff, mobility organizations, nonprofits and industry partners are encouraged to join as well.</p></details>
+      <details class="nfs-qa" data-pending><summary>How much does it cost?</summary><p>The summit is free for public and private fleets. Non-sponsoring suppliers, vendors and consultants can register for $500, which includes both evening events, the summit and a 2027 annual membership to NorCal Clean Cities.</p></details>
+      <details class="nfs-qa" data-pending><summary>I'm a non-sponsoring supplier or consultant. Can I attend?</summary><p>Yes. Choose “Non-Sponsoring Supplier or Consultant” on the <a href="#register">registration form</a>. The $500 fee covers both evening events, the summit and a 2027 annual membership to NorCal Clean Cities. We’ll send an invoice for $500 to your registration email. For a table, vehicle display or other sponsorship, use the <a href="#sponsor" data-open-sponsor>sponsor interest form</a>.</p></details>
+      <details class="nfs-qa"><summary>Is there an evening program?</summary><p>Yes. Geotab and Advantage One are hosting a Welcome Reception on the night of March 24 at Drakes: The Barn in West Sacramento and a Networking Reception after the summit on March 25 at Out of Bounds Brewing in Folsom. More details are sent to everyone who registers.</p></details>
+      <details class="nfs-qa"><summary>How do I register?</summary><p>Use the registration form at the bottom of this page. Registration covers the summit; we will follow up by email with details for the receptions and hotel options.</p></details>
+      <details class="nfs-qa" data-pending><summary>Where do I park?</summary><p>The Citrus Heights Event Center has on-site parking. We'll share parking details with registrants before the event.</p></details>
+      <details class="nfs-qa" data-pending><summary>Where should I stay?</summary><p>We'll send hotel options near the venue to everyone who registers, for the nights of March 24 and 25.</p></details>
+      <details class="nfs-qa"><summary>Can I sponsor or bring a vehicle?</summary><p>Yes. Sponsors can display a vehicle, exhibit or feature their logo. Open the <a href="#sponsor" data-open-sponsor>sponsor interest form</a> and we'll follow up.</p></details>
+      <details class="nfs-qa"><summary>Who is organizing the summit?</summary><p>NorCal Clean Cities and Communities, a nonprofit coalition helping Northern California fleets move to cleaner<span data-pending>, more efficient</span> transportation.</p></details>
+    </div>
+  </div>
+</section>
+
+<!-- ================= REGISTER ================= -->
+<section class="nfs-section nfs-register nfs-on-navy" id="register" aria-labelledby="nfs-reg-h">
+  <div class="nfs-wrap nfs-reg-grid">
+    <div class="nfs-reg-left">
+      <span class="nfs-eyebrow">Registration</span>
+      <h2 id="nfs-reg-h">Register here</h2>
+      <p>Save your spot at the First Annual NorCal Fleet Summit. Registration includes:</p>
+      <ul class="nfs-check">
+        <li>A full day of sessions, panels and vehicle displays</li>
+        <li>Welcome Reception on March 24 and Networking Reception on March 25</li>
+        <li>Hotel options for all registrants</li>
+      </ul>
+      <div class="nfs-reg-meta">
+        <div class="nfs-datecard"><b>March</b><strong>25</strong><span>2027 · Citrus Heights</span></div>
+        <p><strong>Questions?</strong><br>Email <a href="mailto:claurentine@norcalcleancities.org">claurentine@norcalcleancities.org</a></p>
+      </div>
+    </div>
+    <div class="nfs-formcard">
+      <h3>Register for the summit</h3>
+      <p><strong>This is the live Microsoft form.</strong> Submit only if you intend to register.</p>
+      <p>Thursday, March 25, 2027 · Welcome Reception March 24 · Citrus Heights Event Center</p>
+      <iframe class="nfs-msform nfs-msform-reg" src="https://forms.cloud.microsoft/Pages/ResponsePage.aspx?id=gNXb7x1_oEOPnc2j8Np0GsajpoDJJGFNni8ep2lWUBVUOVFSWTdZTkYwM0lHS1hFT1dLTzFZRkwyMy4u&amp;embed=true" title="NorCal Fleet Summit registration form" loading="lazy" allowfullscreen></iframe>
+      <p class="nfs-fallback"><a href="https://forms.cloud.microsoft/Pages/ResponsePage.aspx?id=gNXb7x1_oEOPnc2j8Np0GsajpoDJJGFNni8ep2lWUBVUOVFSWTdZTkYwM0lHS1hFT1dLTzFZRkwyMy4u" target="_blank" rel="noopener">Open registration in Microsoft Forms ↗</a>.</p>
+    </div>
+  </div>
+</section>
+</main>
+
+<!-- ================= FOOTER ================= -->
+<footer class="nfs-foot">
+  <div class="nfs-wrap nfs-foot-in">
+    <div class="nfs-foot-left">
+      <img src="../assets/logo-reversed.svg" alt="NorCal Fleet Summit 27" width="181" height="44" loading="lazy">
+      <p>Thursday, March 25, 2027 · Welcome Reception March 24</p>
+      <p>Citrus Heights Event Center, 6300 Fountain Square Dr, Citrus Heights, CA</p>
+    </div>
+    <div class="nfs-foot-right">
+      <nav class="nfs-foot-nav" aria-label="Footer"><a href="#about">About</a><a href="#agenda">Agenda</a><a href="#sponsor">Sponsor</a><a href="#travel">Travel</a><a href="#faq">FAQ</a><a href="#register">Register</a></nav>
+      <p>Brought to you by <a href="https://norcalcleancities.org/">NorCal Clean Cities and Communities</a></p>
+      <p>Questions? <a href="mailto:claurentine@norcalcleancities.org">claurentine@norcalcleancities.org</a></p>
+    </div>
+  </div>
+</footer>
+
+<script>
+(function(){
+  var root=document.querySelector('.nfs27');
+  if(/[?&]review\b/.test(location.search)) root.classList.add('is-review');
+
+  // Header shadow once the page scrolls
+  var head=document.getElementById('nfs-head');
+  var onScroll=function(){head.classList.toggle('is-scrolled',window.scrollY>8)};
+  onScroll(); window.addEventListener('scroll',onScroll,{passive:true});
+
+  // Mobile menu
+  var btn=root.querySelector('.nfs-menu-btn'), menu=document.getElementById('nfs-mobile');
+  var setMenu=function(open){
+    menu.classList.toggle('is-open',open); btn.setAttribute('aria-expanded',open);
+    btn.setAttribute('aria-label',open?'Close menu':'Open menu');
+    btn.querySelector('.nfs-m-open').style.display=open?'none':'';
+    btn.querySelector('.nfs-m-close').style.display=open?'':'none';
+    document.documentElement.style.overflow=open?'hidden':'';
+  };
+  btn.addEventListener('click',function(){setMenu(!menu.classList.contains('is-open'))});
+  menu.addEventListener('click',function(e){if(e.target.closest('a'))setMenu(false)});
+  document.addEventListener('keydown',function(e){if(e.key==='Escape'&&menu.classList.contains('is-open')){setMenu(false);btn.focus()}});
+  window.addEventListener('resize',function(){if(window.innerWidth>900&&menu.classList.contains('is-open'))setMenu(false)});
+
+  // Sponsor form dialog (the form loads only when opened)
+  var dlg=document.getElementById('sponsor-form');
+  var openDlg=function(e){if(e)e.preventDefault();dlg.showModal()};
+  root.querySelectorAll('[data-open-sponsor]').forEach(function(b){b.addEventListener('click',openDlg)});
+  dlg.querySelector('[data-close]').addEventListener('click',function(){dlg.close()});
+  dlg.addEventListener('click',function(e){if(e.target===dlg)dlg.close()});
+  if(location.hash==='#sponsor-form') openDlg();
+
+  // Calendar menu closes on outside click or Escape
+  var cal=root.querySelector('.nfs-cal');
+  if(cal){document.addEventListener('click',function(e){if(cal.open&&!cal.contains(e.target))cal.open=false});
+    cal.addEventListener('keydown',function(e){if(e.key==='Escape'){cal.open=false;cal.querySelector('summary').focus()}})}
+
+  // Countdown under the big 25 (computed, hidden after the event)
+  var cd=root.querySelector('[data-countdown]');
+  if(cd){var days=Math.ceil((Date.UTC(2027,2,25,15)-Date.now())/864e5);
+    if(days>1){cd.textContent=days+' days to go';cd.hidden=false}else if(days===1){cd.textContent='Tomorrow';cd.hidden=false}}
+
+  if(root.classList.contains('nfs-motion')){
+    // Reveal once on scroll; siblings stagger a little
+    var sel=['.nfs-section>.nfs-wrap>.nfs-eyebrow','.nfs-section>.nfs-wrap>.nfs-h2','.nfs-section>.nfs-wrap>.nfs-lede',
+      '.nfs-about-grid>*','.nfs-topic','.nfs-head2','.nfs-evenings-h','.nfs-evening',
+      '.nfs-sponsor-copy>*','.nfs-spot','.nfs-gphotos>*','.nfs-video','.nfs-partner-h','.nfs-plogos li',
+      '.nfs-travel-grid>*','.nfs-faq-grid>*','.nfs-reg-grid>*'];
+    var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('is-in');io.unobserve(e.target)}})},{rootMargin:'0px 0px -12% 0px'});
+    root.querySelectorAll(sel.join(',')).forEach(function(el){
+      var i=Array.prototype.indexOf.call(el.parentNode.children,el);
+      el.classList.add('nfs-rv'); el.style.setProperty('--i',Math.min(Math.max(i,0),4)); io.observe(el);
+    });
+    // Safety net: anything already scrolled past (a fast fling, a backgrounded tab) is shown too
+    var rvSweep=function(){root.querySelectorAll('.nfs-rv:not(.is-in)').forEach(function(el){if(el.getBoundingClientRect().top<innerHeight){el.classList.add('is-in');io.unobserve(el)}})};
+    var rvT; window.addEventListener('scroll',function(){clearTimeout(rvT);rvT=setTimeout(rvSweep,150)},{passive:true});
+
+    // What to expect: the step in the middle of the screen picks the photo
+    var steps=[].slice.call(root.querySelectorAll('.nfs-step')), figs=[].slice.call(root.querySelectorAll('.nfs-story-media figure')),
+        sn=root.querySelector('[data-story-n]'), sOn=0;
+    var setStep=function(n){
+      if(n===sOn) return;
+      figs.forEach(function(f,k){f.classList.toggle('was-on',k===sOn);f.classList.toggle('is-on',k===n)});
+      steps.forEach(function(st,k){st.classList.toggle('is-on',k===n)});
+      sn.textContent='0'+(n+1); sOn=n;
+    };
+    var sio=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting)setStep(steps.indexOf(e.target))})},{rootMargin:'-45% 0px -45% 0px'});
+    steps.forEach(function(st){sio.observe(st)});
+    root.classList.add('nfs-ready');
+  }
+})();
+</script>
+</div>
+<!-- END NFS27 -->
+<script src="../program.js"></script></body>
+</html>

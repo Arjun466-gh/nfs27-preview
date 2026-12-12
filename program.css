@@ -1,0 +1,27 @@
+.nfs-facts{background:var(--lb-15);padding:30px 20px;margin-top:40px}
+.nfs-fact b,.nfs-fact span{color:var(--navy-80)}
+.nfs-fact strong{color:var(--navy)}
+.nfs-sponsor-copy .nfs-small{font-size:1rem;line-height:1.55;max-width:72ch}
+.packmat{width:100%;height:100%;max-height:460px;object-fit:cover;border-radius:6px}
+@media(min-width:901px){.nfs-sponsor-grid{grid-template-columns:3fr 1fr;gap:4vw}}
+.nfs27 .nfs-sched{background:none}
+.nfs-sched li:not([hidden]){grid-template-columns:9rem minmax(0,1fr);align-items:center;min-height:170px;padding:28px 18px}
+.nfs-sched li:after{left:0}
+.nfs-sched li{position:relative}
+.nfs-sched li::before{content:'';position:absolute;bottom:0;left:0;width:100%;height:4px;transform-origin:left;transform:scaleX(var(--fill,0));background:var(--gold);z-index:1}
+.nfs-agenda-lead .nfs-countdown{display:none}
+.nfs-agenda-list{min-width:0}
+.nfs-reg-grid>*{min-width:0}
+.nfs27 .nfs-formcard .nfs-fallback a{font-weight:800;color:var(--navy)}
+@media(max-width:900px){
+.nfs-head-in{width:94%;gap:5px}.nfs-logo img{height:34px;max-width:38vw;object-fit:contain}
+.nfs-head-right .nfs-btn-gold{display:inline-flex;font-size:13px;padding-inline:10px}
+.packmat{max-height:340px}
+}
+@media(max-width:650px){
+.nfs-sched li:not([hidden]){grid-template-columns:1fr;gap:8px;min-height:190px;padding:24px 16px}
+.nfs-time span{display:inline}
+}
+@media(prefers-reduced-motion:no-preference){
+.nfs-sched li{transition:background .32s,color .32s,transform .42s}
+}
