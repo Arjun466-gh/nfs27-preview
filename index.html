@@ -202,7 +202,7 @@ html{background:#0d2237}body{background:#fff}
    while the day plays out; the big clock and the gold marker follow the session in view.
    Phones and reduced motion get a plain, fully readable list. */
 .nfs-agenda-stage{padding-top:clamp(56px,8vw,104px)}
-.nfs-agenda-grid{display:grid;grid-template-columns:minmax(0,.95fr) minmax(0,1.25fr);gap:clamp(40px,6vw,96px);align-items:center}
+.nfs-agenda-grid{display:grid;grid-template-columns:minmax(0,3fr) minmax(0,7fr);gap:clamp(32px,4vw,64px);align-items:center}
 .nfs-agenda-date{margin-top:var(--s4);font-size:1.12rem;font-weight:700;color:var(--navy);line-height:1.45}
 .nfs-agenda-date span{display:block;font-weight:500;font-size:.97rem;color:var(--navy-80)}
 .nfs-clock{display:none}
@@ -227,12 +227,13 @@ html{background:#0d2237}body{background:#fff}
 .nfs-agenda-extra a{color:var(--navy);font-weight:700;text-underline-offset:3px}
 .nfs-agenda-after{padding-bottom:clamp(56px,8vw,104px)}
 @media (min-width:900px) and (min-height:680px){
-  .nfs27.nfs-motion .nfs-agenda-pin{height:400vh}
+  .nfs27.nfs-motion .nfs-agenda-pin{height:480vh}
+  .nfs27.nfs-motion .nfs-agenda-grid{align-items:start}
   .nfs27.nfs-motion .nfs-agenda-list{translate:0 var(--shift,0px)}
   .nfs27.nfs-motion .nfs-agenda-stage{overflow:hidden}
   .nfs27.nfs-motion .nfs-agenda-stage{position:sticky;top:75px;height:calc(100vh - 75px);display:flex;align-items:flex-start;padding-top:clamp(32px,7vh,72px)}
   .nfs27.nfs-motion .nfs-agenda-stage>.nfs-wrap{width:min(var(--wrap),100% - 2*clamp(20px,4vw,40px))}
-  .nfs27.nfs-motion .nfs-clock{display:flex;align-items:center;gap:var(--s5);margin-top:clamp(24px,4vh,44px)}
+  .nfs27.nfs-motion .nfs-clock{display:flex;flex-direction:column;align-items:flex-start;gap:var(--s4);margin-top:clamp(24px,4vh,44px)}
   .nfs-dial{position:relative;flex:none;width:clamp(190px,17vw,240px);aspect-ratio:1;display:grid;place-items:center}
   .nfs-dial svg{position:absolute;inset:0;width:100%;height:100%;transform:rotate(-90deg);overflow:visible}
   .nfs-dial-track{fill:none;stroke:var(--navy-15);stroke-width:3}
@@ -255,6 +256,12 @@ html{background:#0d2237}body{background:#fff}
   .nfs27.nfs-motion .nfs-sched li{transition:opacity .25s var(--ease-out),background-color .25s}
   .nfs27.nfs-motion .nfs-sched li.is-on{background:linear-gradient(90deg,var(--gold-15),rgb(255 246 218/0) 85%)}
 }
+@media (min-width:900px) and (min-height:680px) and (max-height:840px){
+  .nfs27.nfs-motion .nfs-clock{flex-direction:row;align-items:center;gap:var(--s4);margin-top:var(--s4)}
+  .nfs27.nfs-motion .nfs-dial{width:140px}
+  .nfs27.nfs-motion .nfs-clock-t{font-size:2rem}
+  .nfs27.nfs-motion .nfs-clock-s{font-size:1.1rem}
+}
 .nfs-evenings-h{font-size:1.5rem;font-weight:800;margin-top:clamp(48px,6vw,72px);margin-bottom:var(--s5)}
 .nfs-evenings{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:var(--s4)}
 .nfs-evening{position:relative;min-height:320px;border-radius:var(--radius-lg);overflow:hidden;color:var(--white);display:flex;flex-direction:column;justify-content:space-between;padding:var(--s6);isolation:isolate}
@@ -274,9 +281,9 @@ html{background:#0d2237}body{background:#fff}
 /* ---------- Sponsor ---------- */
 .nfs-sponsor{position:relative;color:var(--white);background:var(--navy-deep);overflow:hidden;isolation:isolate}
 .nfs-sponsor::before{content:"";position:absolute;inset:auto -10% -40% auto;width:60%;aspect-ratio:1;z-index:-1;background:radial-gradient(closest-side,rgb(255 193 7/.12),rgb(255 193 7/0))}
-.nfs-sponsor-grid{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:clamp(40px,6vw,88px);align-items:center}
+.nfs-sponsor-grid{display:grid;grid-template-columns:minmax(0,3fr) minmax(0,1fr);gap:clamp(40px,6vw,88px);align-items:center}
 .nfs-sponsor h2{color:var(--white)}
-.nfs-sponsor p{color:#dde7ee;font-size:1.08rem;line-height:1.7;margin-top:var(--s4);max-width:46ch}
+.nfs-sponsor p{color:#dde7ee;font-size:1.08rem;line-height:1.7;margin-top:var(--s4);max-width:78ch}
 .nfs-sponsor .nfs-btns{margin-top:var(--s6)}
 .nfs-sponsor .nfs-small{font-size:.95rem;color:var(--lightblue);margin-top:var(--s5)}
 .nfs-sponsor .nfs-small a{color:var(--white);font-weight:700}
@@ -292,7 +299,8 @@ html{background:#0d2237}body{background:#fff}
 .nfs-spot-tall b{font-size:1.45rem}
 .nfs27.nfs-motion .nfs-spot.nfs-rv{transform:none;clip-path:inset(0 0 100% 0 round 14px);transition:clip-path 1s var(--ease-out),opacity .6s;transition-delay:calc(var(--i,0)*90ms)}
 .nfs27.nfs-motion .nfs-spot.nfs-rv.is-in{clip-path:inset(0 0 0 0 round 14px)}
-@media (max-width:900px){.nfs-sponsor-grid{grid-template-columns:minmax(0,1fr)}}
+.nfs-spots-one{grid-template-columns:minmax(0,1fr);grid-template-rows:none}.nfs-spots-one .nfs-spot{grid-row:auto;min-height:0;aspect-ratio:3/4}
+@media (max-width:900px){.nfs-spots-one .nfs-spot{aspect-ratio:4/3}.nfs-sponsor-grid{grid-template-columns:minmax(0,1fr)}}
 @media (max-width:560px){.nfs-spots{grid-template-rows:none}.nfs-spot-tall{grid-row:auto;grid-column:1/-1;min-height:260px}.nfs-spot{min-height:170px}.nfs-spot:last-child{grid-column:1/-1}}
 
 /* Sponsor form dialog */
@@ -572,9 +580,9 @@ html{background:#0d2237}body{background:#fff}
           <div class="nfs-clock" aria-hidden="true">
             <div class="nfs-dial">
               <svg viewBox="0 0 120 120"><circle class="nfs-dial-track" cx="60" cy="60" r="54"/><circle class="nfs-dial-fill" cx="60" cy="60" r="54" pathLength="100"/><g class="nfs-dial-ticks"></g></svg>
-              <div class="nfs-clock-row"><span class="nfs-clock-t" data-clock-time>8:30</span><span class="nfs-clock-m" data-clock-mer>AM</span></div>
+              <div class="nfs-clock-row"><span class="nfs-clock-t" data-clock-time>8:00</span><span class="nfs-clock-m" data-clock-mer>AM</span></div>
             </div>
-            <div class="nfs-clock-cap"><span class="nfs-clock-k" data-clock-k>Session 1 of 11</span><span class="nfs-clock-s" data-clock-title>Check-in and displays</span></div>
+            <div class="nfs-clock-cap"><span class="nfs-clock-k" data-clock-k>Session 1 of 14</span><span class="nfs-clock-s" data-clock-title>Check-in and displays</span></div>
           </div>
           <p class="nfs-countdown" data-countdown hidden></p>
           <p class="nfs-note">More details coming soon. Times, sessions, and speakers will be posted as they are confirmed. Schedule is subject to change.</p>
@@ -587,16 +595,19 @@ html{background:#0d2237}body{background:#fff}
           </aside>
           <p class="nfs-day-label"><b>Thursday, March 25</b> Summit day</p>
           <ol class="nfs-sched">
-            <li><span class="nfs-time">8:30<small>AM</small></span><div><h3>Check-in and displays</h3><p>Vehicle displays open on the lot with hot coffee and breakfast pastries</p></div></li>
+            <li><span class="nfs-time">8:00<small>AM</small></span><div><h3>Check-in and displays</h3><p>Vehicle displays open on the lot with hot coffee and breakfast pastries</p></div></li>
             <li><span class="nfs-time">9:00<small>AM</small></span><div><h3>Welcome</h3><p>Setting the stage for the day</p></div></li>
-            <li><span class="nfs-time">9:30<small>AM</small></span><div><h3>Keynote speaker</h3><p>Kick the day off with our keynote speaker</p></div></li>
+            <li><span class="nfs-time">9:15<small>AM</small></span><div><h3>Keynote speaker</h3><p>Kick the day off with our keynote speaker</p></div></li>
             <li><span class="nfs-time">10:00<small>AM</small></span><div><h3>Opening panel</h3><p>Interactive panel on the newest fleet technologies</p></div></li>
-            <li><span class="nfs-time">10:45<small>AM</small></span><div><h3>Coffee break</h3><p>Grab a coffee and a snack and network with other attendees</p></div></li>
-            <li><span class="nfs-time">11:00<small>AM</small></span><div><h3>Morning breakout sessions</h3><p>Panels and presentations on new vehicle technology, charging, and infrastructure</p></div></li>
+            <li><span class="nfs-time">10:45<small>AM</small></span><div><h3>Coffee break</h3><p>Grab a coffee and a snack and network with other attendees or visit vehicle displays</p></div></li>
+            <li><span class="nfs-time">11:10<small>AM</small></span><div><h3>Morning breakout sessions</h3><p>Panels and presentations on new vehicle technology, charging, and infrastructure</p></div></li>
             <li><span class="nfs-time">12:00<small>PM</small></span><div><h3>Lunch</h3><p>Lunch from a local restaurant provided for all attendees</p></div></li>
-            <li><span class="nfs-time">1:00<small>PM</small></span><div><h3>Afternoon breakout sessions</h3><p>Panels and presentations on funding opportunities, planning and operations, leadership and culture, and workforce development</p></div></li>
-            <li><span class="nfs-time">2:45<small>PM</small></span><div><h3>Break</h3><p>An opportunity for networking and a snack</p></div></li>
-            <li><span class="nfs-time">3:00<small>PM</small></span><div><h3>Closing remarks</h3><p>Wrap the day up with us</p></div></li>
+            <li><span class="nfs-time">1:15<small>PM</small></span><div><h3>Afternoon breakout sessions</h3><p>Until 2:00 PM. Panels and presentations on funding opportunities, planning and operations, and leadership and culture</p></div></li>
+            <li><span class="nfs-time">2:05<small>PM</small></span><div><h3>Afternoon breakout sessions</h3><p>Until 2:50 PM. Panels and presentations on current policy updates in the fleet space</p></div></li>
+            <li><span class="nfs-time">2:55<small>PM</small></span><div><h3>Break</h3><p>An opportunity for networking and a snack</p></div></li>
+            <li><span class="nfs-time">3:10<small>PM</small></span><div><h3>Afternoon breakout sessions</h3><p>Panels and presentations on clean mobility and workforce development</p></div></li>
+            <li><span class="nfs-time">4:00<small>PM</small></span><div><h3>Closing general session</h3><p>One more session to complete the day</p></div></li>
+            <li><span class="nfs-time">4:45<small>PM</small></span><div><h3>Closing remarks and thank you</h3><p>Wrap up the day with us</p></div></li>
             <li class="is-evening"><span class="nfs-time">5:00<small>PM</small></span><div><h3>Networking Reception</h3><p>At Out of Bounds Brewing in Folsom. Meet for a drink, a bite, and an opportunity to keep the conversation going</p></div></li>
           </ol>
           <div class="nfs-agenda-extra" data-pending>
@@ -632,16 +643,14 @@ html{background:#0d2237}body{background:#fff}
       <span class="nfs-eyebrow">Sponsor</span>
       <h2 class="nfs-h2" id="nfs-sponsor-h">Become a sponsor</h2>
       <p>Put your organization in front of public and private fleet managers, industry partners and agencies from across Northern California.</p>
-      <p>Sponsors can display a vehicle, add their logo, or host a meal or break. Tell us you're interested and we'll follow up with what's available.</p>
+      <p>Sponsors can display a vehicle or add their logo. Tell us you're interested and we'll follow up with what's available.</p>
       <div class="nfs-btns"><button class="nfs-btn nfs-btn-gold" type="button" data-open-sponsor>Sponsor interest form</button></div>
-      <p class="nfs-small" data-pending>Supplier or consultant who isn't sponsoring? You're welcome to attend: <a href="#register">register here</a> ($500).</p>
+      <p class="nfs-small">Supplier or consultant who isn't sponsoring? You're welcome to <a href="#register">attend as a NorCal Clean Cities Member</a>, starting at $500. Total cost includes access to both evening events, the summit, and a 2027 Annual Membership to NorCal Clean Cities.</p>
+      <p class="nfs-small">Affiliate Annual Membership includes: your logo on our website, biweekly newsletter, and workshop handouts and access to the members only portion of our site. If you're interested in the membership levels above Affiliate Member, please reach out to <a href="mailto:admin@norcalcleancities.org">admin@norcalcleancities.org</a>.</p>
     </div>
     <!-- EDIT: SPONSOR OPTIONS  one <li> per option -->
-    <ul class="nfs-spots">
+    <ul class="nfs-spots nfs-spots-one">
       <li class="nfs-spot nfs-spot-tall"><img src="./assets/sponsor-vehicle.jpg" alt="An electric work truck with a driver at a NorCal Fleet Academy vehicle display" loading="lazy"><div><b>Vehicle display</b><span>On the lot all day, where every attendee walks by</span></div></li>
-      <li class="nfs-spot"><img src="./assets/sponsor-breakfast.jpg" alt="A catered spread with a Geotab sponsor sign at a NorCal Fleet Academy event" loading="lazy"><div><b>Coffee and Pastries</b><span>Start the day with your name on the table</span></div></li>
-      <li class="nfs-spot"><img src="./assets/sponsor-lunch.jpg" alt="Catered dishes laid out on a buffet table" loading="lazy"><div><b>Lunch</b><span>Host lunch with the exhibitors</span></div></li>
-      <li class="nfs-spot"><img src="./assets/sponsor-breaks.jpg" alt="Attendees serve themselves at a snack table during a break" loading="lazy"><div><b>Breaks</b><span>Coffee and conversation between sessions</span></div></li>
     </ul>
   </div>
 </section>
@@ -729,14 +738,14 @@ html{background:#0d2237}body{background:#fff}
       <p>Something else on your mind? Email <a href="mailto:claurentine@norcalcleancities.org">claurentine@norcalcleancities.org</a> and we'll get back to you.</p>
     </div>
     <div>
-      <details class="nfs-qa"><summary>Who should attend?</summary><p>Anyone who manages, plans or funds a fleet: cities, counties, school districts, transit and utilities, plus private fleets of any size.<span> Shop and operations leaders, procurement, sustainability staff and industry partners are welcome too.</span></p></details>
-      <details class="nfs-qa" data-pending><summary>How much does it cost?</summary><p>The summit is free for public and private fleets. Non-sponsoring suppliers, vendors and consultants can register for $500.</p></details>
-      <details class="nfs-qa" data-pending><summary>I'm a non-sponsoring supplier or consultant. Can I attend?</summary><p>Yes. Register with the form below and choose the supplier option. Registration is $500. If you'd like a table, vehicle display or meal sponsorship instead, use the <a href="#sponsor">sponsor interest form</a>.</p></details>
+      <details class="nfs-qa"><summary>Who should attend?</summary><p>Anyone who manages, plans or funds a fleet: cities, counties, school districts, transit and utilities, plus private fleets of any size. Shop and operations leaders, procurement and sustainability staff, mobility organizations and nonprofits, and industry partners are encouraged to join as well.</p></details>
+      <details class="nfs-qa"><summary>How much does it cost?</summary><p>The summit is free for public and private fleets. Non-sponsoring suppliers, vendors and consultants can register for $500, which includes access to both evening events, the summit, and a 2027 Annual Membership to NorCal Clean Cities.</p></details>
+      <details class="nfs-qa"><summary>I'm a non-sponsoring supplier or consultant. Can I attend?</summary><p>Yes. Register with the form below and choose the Non-Sponsoring Supplier or Consultant option. Registration is $500, which includes access to both evening events, the summit, and a 2027 Annual Membership to NorCal Clean Cities. An invoice for $500 will be sent directly to the email you have provided in your registration form. If you'd like a table, vehicle display or other sponsorship instead, use the <a href="#sponsor">sponsor interest form</a>.</p></details>
       <details class="nfs-qa"><summary>Is there an evening program?</summary><p>Yes. Geotab and Advantage One are hosting a Welcome Reception on the night of March 24 at Drakes: The Barn in West Sacramento and a Networking Reception after the summit on March 25 at Out of Bounds Brewing in Folsom. More details are sent to everyone who registers.</p></details>
       <details class="nfs-qa"><summary>How do I register?</summary><p>Use the registration form at the bottom of this page. Registration covers the summit; we will follow up by email with details for the receptions and hotel options.</p></details>
       <details class="nfs-qa" data-pending><summary>Where do I park?</summary><p>The Citrus Heights Event Center has on-site parking. We'll share parking details with registrants before the event.</p></details>
       <details class="nfs-qa" data-pending><summary>Where should I stay?</summary><p>We'll send hotel options near the venue to everyone who registers, for the nights of March 24 and 25.</p></details>
-      <details class="nfs-qa"><summary>Can I sponsor or bring a vehicle?</summary><p>Yes. Sponsors can display a vehicle, add their logo or host a meal. Open the <a href="#sponsor" data-open-sponsor>sponsor interest form</a> and we'll follow up.</p></details>
+      <details class="nfs-qa"><summary>Can I sponsor or bring a vehicle?</summary><p>Yes. Sponsors can display a vehicle or add their logo. Open the <a href="#sponsor" data-open-sponsor>sponsor interest form</a> and we'll follow up.</p></details>
       <details class="nfs-qa"><summary>Who is organizing the summit?</summary><p>NorCal Clean Cities and Communities, a nonprofit coalition helping Northern California fleets move to cleaner<span data-pending>, more efficient</span> transportation.</p></details>
     </div>
   </div>
